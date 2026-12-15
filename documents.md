@@ -33,3 +33,5 @@ Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sona
 
 ## Projects at Brigham Young University- Hawaii
 [Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions]({{ '/documents/irregular-dice/' | relative_url }})
+
+{% include _viewer-modal.html %}
