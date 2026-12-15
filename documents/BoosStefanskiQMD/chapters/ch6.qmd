@@ -89,11 +89,11 @@ I(\sigma) &= E([\partial \log f(Y;\theta)/\partial \theta]^2) \\
 
 ## 6.3
 
-In Condition 5 of Theorem 6.6 (p. 284) we have the assumption that $E[\partial \log f(Y_1;\theta)/\partial \theta] = 0$. For continuous distributions this mean zero assumption follows if $$\int\left[\frac \partial {\partial \theta} f(y;\theta)\right] dy=\frac \partial {\partial \theta}\int\left[ f(y;\theta)dy\right] $$ because this latter integral is one by the definition of a density function. The typical proof that this interchange of differentiability and integration is allowed assumes that for each $\theta_0 \in \Theta$, there is a bounding function $g_1(y)$ (possibly depending on $\theta_0$) and a neighborhood of $\theta_0$ such that for all $y$ and for all $\theta$ in the neighborhood of $|\partial f(y;\theta)/\partial \theta| \leq g_1(y)$ and $\int g_1(y)dy < \infty$. Use the dominated convergence theorem to show that this condition allows the above interchange.
+In Condition 5 of Theorem 6.6 (p. 284) we have the assumption that $E[\partial \log f(Y_1;\theta)/\partial \theta] = 0$. For continuous distributions this mean zero assumption follows if $$\int\left[\frac \partial {\partial \theta} f(y;\theta)\right] dy=\frac \partial {\partial \theta}\int\left[ f(y;\theta)dy\right] $$ because this latter integral is one by the definition of a density function. The typical proof that this interchange of differentiability and integration is allowed assumes that for each $\theta_0 \in \Theta$, there is a bounding function $g_1(y)$ (possibly depending on $\theta_0$) and a neighborhood of $\theta_0$ such that for all $y$ and for all $\theta$ in the neighborhood, $|\partial f(y;\theta)/\partial \theta| \leq g_1(y)$ and $\int g_1(y)dy < \infty$. Use the dominated convergence theorem to show that this condition allows the above interchange.
 
 Solution:
 
-I begin by assuming what was stated in "the typical proof)."  That for each $\theta_0 \in \Theta$, there is a bounding function $g_1(y)$ (possibly depending on $\theta_0$) and a neighborhood of $\theta_0$ such that for all $y$ and for all $\theta$ in the neighborhood of $|\partial f(y;\theta)/\partial \theta| \leq g_1(y)$.
+I begin by assuming what was stated in "the typical proof)."  That for each $\theta_0 \in \Theta$, there is a bounding function $g_1(y)$ (possibly depending on $\theta_0$) and a neighborhood of $\theta_0$ such that for all $y$ and for all $\theta$ in the neighborhood, $|\partial f(y;\theta)/\partial \theta| \leq g_1(y)$.
 
 Note that: 
 $$\begin{aligned}

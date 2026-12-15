@@ -38,7 +38,7 @@ Suppose we have data $X_1, \dots, X_n$ that are iid. The sign test for $H_0: med
 
 Defining M-estimator for the sample median (Example 7.4.2):
 
-$\hat \theta = \hat \eta_{1/2} = F_n^{-1}(1/2)$ satisfies $\sum \left[\frac 1 2 - I(Y_i \leq \hat \theta) \right] = c_n$, where $|c_n| = n\left|F_n^{-1}(\hat \theta)- \frac 1 2\right| \leq 1$.
+$\hat \theta = \hat \eta_{1/2} = F_n^{-1}(1/2)$ satisfies $\sum \left[\frac 1 2 - I(Y_i \leq \hat \theta) \right] = c_n$, where $|c_n| = n\left|F_n(\hat \theta)- \frac 1 2\right| \leq 1$.
 
 $$\begin{aligned}
 \implies \psi(X_i, \theta) &= \frac 1 2 - I(X_i \leq \theta) \\
@@ -63,7 +63,7 @@ V_{\psi} &= B = \frac 1 4  & \text{one dimensional case reduction, pg. 347} \\
 
 ### b.
 
-Using the expression for the asymptotic variance of the sample median, write down the form of a generalized Wald statistic $T_{GW}$, and explain why it is not as attractive to use her as $T_{GS}$
+Using the expression for the asymptotic variance of the sample median, write down the form of a generalized Wald statistic $T_{GW}$, and explain why it is not as attractive to use here as $T_{GS}$
 
 Solution:
 

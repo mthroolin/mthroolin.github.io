@@ -145,7 +145,7 @@ $$
 
 ### c) 
 
-Find the estimator obtained by minimizing $\rho_*(\mu) = \sum_{i=1}^n \frac{(Y_i- \mu)^2}{c^2\mu^2} + 2log(\mu)$.
+Find the estimator obtained by minimizing $\rho_*(\mu) = \sum_{i=1}^n \left\{\frac{(Y_i- \mu)^2}{c^2\mu^2} + 2\log(\mu)\right\}$.
 
 Solution:
 
@@ -219,7 +219,7 @@ Thus $\hat{\mu}_{MLE}$ and $\hat{\mu}_{^*{WLS}}$ are equally more efficient than
 
 ### e)
 
-Find $E[\rho_* ' (\mu)]$ and show that it does not equal zero.
+Find $E[\rho_* ' (\mu)]$. Is it equal to zero?
 
 Solution:
 
