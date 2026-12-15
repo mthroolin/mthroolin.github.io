@@ -19,3 +19,16 @@
     if ('ResizeObserver' in window) new ResizeObserver(set).observe(nav);
   })();
 </script>
+<script>
+  // Open links to other websites in a new tab
+  (function () {
+    var links = document.querySelectorAll('a[href]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      if ((a.protocol === 'http:' || a.protocol === 'https:') && a.host !== window.location.host) {
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+      }
+    }
+  })();
+</script>
