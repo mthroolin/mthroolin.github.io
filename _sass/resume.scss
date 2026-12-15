@@ -119,3 +119,29 @@ em {
 a:hover {
   color: $highlightcolor;
 }
+
+/* Scrollable publications list (Work Samples page) */
+.pub-scroll {
+  max-height: 22em;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  margin: 0.5em 0 1.5em;
+  padding: 0.75em 1em;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+  box-shadow: inset 0 -12px 12px -12px rgba(0, 0, 0, 0.15);
+}
+.pub-scroll p {
+  margin: 0 0 0.9em;
+}
+.pub-scroll p:last-child {
+  margin-bottom: 0;
+}
+.pub-scroll:focus {
+  outline: 2px solid $highlightcolor;
+  outline-offset: 2px;
+}
+@media print {
+  .pub-scroll { max-height: none; overflow: visible; border: 0; box-shadow: none; padding: 0; }
+}

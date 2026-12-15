@@ -5,6 +5,9 @@ bibliography: references.bib
 ---
 
 ## Publications {#publications}
+
+<div class="pub-scroll" markdown="1" tabindex="0" role="region" aria-label="Publications list">
+
 Sonar S, **Throolin M**, Smith S, Sago J, Selong ET, Adams N, Dibbert J, Quirk MD, Schaff NJ, Schwantje H, Posbergh CJ, Bimczok D. Limited efficacy of enrofloxacin against *Mesomycoplasma ovipneumoniae* infection in domestic lambs. *Frontiers in Veterinary Science* 2026;13:1944866. doi: [10.3389/fvets.2026.1944866](https://doi.org/10.3389/fvets.2026.1944866)
 
 Sarwal A, **Throolin M**, Wei G, Nevers M, Hartsell SE, Shen J, Boucher RE, Beddhu S. Impact of automatic e-consults on use of SGLT2i and GLP-1 RA in rural veterans with type 2 diabetes and chronic kidney disease. *Primary Care Diabetes* 2026;20(3):401-403. doi: [10.1016/j.pcd.2026.04.004](https://doi.org/10.1016/j.pcd.2026.04.004)
@@ -16,6 +19,8 @@ Derington CG, Sarwal A, Wei G, Hartsell SE, **Throolin M**, Singh R, Nevers MR, 
 Jacobson BT, DeWit-Dibbert J, Zanca L, Sonar S, Hardy C, **Throolin M**, Brewster P, Andujo K, Jones K, Sago J, Smith S, Bowen L, Bimczok D. Pathogen delivery route impacts disease severity in experimental Mycoplasma ovipneumoniae infection of domestic lambs. *Veterinary Research* 56, 10 (2025). doi: [10.1186/s13567-024-01439-y](https://doi.org/10.1186/s13567-024-01439-y)
 
 Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sonar S, Zanca L, Schwarz ER, Bimczok D. Innovative Methodology for Antimicrobial Susceptibility Determination in Mycoplasma Biofilms. *Microorganisms* 2024; 12(12):2650. doi: [10.3390/microorganisms12122650](https://doi.org/10.3390/microorganisms12122650)
+
+</div>
 
 ## Projects at the University of Utah
 
