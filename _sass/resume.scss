@@ -191,3 +191,14 @@ a:hover {
   .coursework, .coursework .coursework-school { break-inside: avoid; page-break-inside: avoid; }
   .coursework .coursework-school { break-after: avoid; page-break-after: avoid; margin: .5em 0 .3em; }
 }
+/* Publication entries on Work Samples: title first */
+.pub-scroll p.pub { margin: 0 0 1.1em; line-height: 1.35; }
+.pub-scroll .pub-title { display: block; font-weight: 700; }
+.pub-scroll .pub-authors { display: block; font-size: .85em; color: #555; margin-top: .2em; }
+.pub-scroll .pub-venue { display: block; font-size: .85em; color: #555; }
+
+/* Publication entries on Work Samples: title first */
+.pub-scroll p.pub { margin: 0 0 1.3em; line-height: 1.35; }
+.pub-scroll p.pub br { display: none; }
+.pub-scroll .pub-title { display: block; font-weight: 700; }
+.pub-scroll .pub-authors, .pub-scroll .pub-venue { display: block; font-size: .85em; color: #555; margin-top: .15em; }
