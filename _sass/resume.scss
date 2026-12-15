@@ -155,3 +155,15 @@ a:hover {
   background: #f1f3f5; border: 1px solid #dde1e5; border-radius: 999px;
 }
 @media print { .resume .coursework li, .coursework li { background: none; } }
+
+/* Publication entries on Work Samples: title first */
+.pub-scroll p.pub { margin: 0 0 1.1em; line-height: 1.35; }
+.pub-scroll .pub-title { display: block; font-weight: 700; }
+.pub-scroll .pub-authors { display: block; font-size: .85em; color: #555; margin-top: .2em; }
+.pub-scroll .pub-venue { display: block; font-size: .85em; color: #555; }
+
+/* Publication entries on Work Samples: title first */
+.pub-scroll p.pub { margin: 0 0 1.3em; line-height: 1.35; }
+.pub-scroll p.pub br { display: none; }
+.pub-scroll .pub-title { display: block; font-weight: 700; }
+.pub-scroll .pub-authors, .pub-scroll .pub-venue { display: block; font-size: .85em; color: #555; margin-top: .15em; }
