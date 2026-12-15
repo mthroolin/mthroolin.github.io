@@ -1,7 +1,8 @@
 name: Build and Deploy Jekyll Site
 
-# Every deploy re-renders the Boos & Stefanski Quarto book from
-# documents/BoosStefanskiQMD/ and publishes it at /documents/BoosStefanski/.
+# Every deploy re-renders the Boos & Stefanski Quarto book (HTML and PDF) from
+# documents/BoosStefanskiQMD/ into /documents/BoosStefanski/. The site page
+# /documents/boos-stefanski/ embeds it with a Download PDF button.
 # Edit the .qmd files and push; there is no need to render locally.
 
 on:
@@ -30,8 +31,10 @@ jobs:
         uses: actions/checkout@v4
 
       # ---------- Boos & Stefanski book (Quarto + R) ----------
-      - name: Setup Quarto
+      - name: Setup Quarto (with TinyTeX for the PDF)
         uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          tinytex: true
 
       - name: Setup R
         uses: r-lib/actions/setup-r@v2
@@ -84,10 +87,12 @@ jobs:
 
       - name: Render Boos and Stefanski book
         run: |
-          quarto render "$QMD_DIR" --to html --output-dir _output
+          set -e
+          quarto render "$QMD_DIR" --output-dir _output   # HTML book + BoosStefanski.pdf
           rm -rf "$BOOK_OUT"
           mkdir -p "$BOOK_OUT"
           cp -r "$QMD_DIR/_output/." "$BOOK_OUT/"
+          test -f "$BOOK_OUT/BoosStefanski.pdf"   # fail loudly if the PDF did not build
 
       # ---------- Jekyll site ----------
       - name: Setup Ruby

@@ -19,17 +19,17 @@ Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sona
 
 ## Projects at the University of Utah
 
-[Selected Solutions to Boos and Stefanski]({{ site.baseurl }}/documents/BoosStefanski/){:target="_blank"}
+[Selected Solutions to Boos and Stefanski]({{ '/documents/boos-stefanski/' | relative_url }})
 
-[The Impact of Neurobehavior on Feeding Outcomes in Neonates with CHD](neonate_feeding.html){:target="_blank"}
+[The Impact of Neurobehavior on Feeding Outcomes in Neonates with CHD]({{ '/documents/neonate-feeding/' | relative_url }})
 
 ## Projects at Montana State University
 
-[An Introduction to Directed Acyclic Graphs and Markov Equivalence](throolin_writingproject.pdf){:target="_blank"}
+[An Introduction to Directed Acyclic Graphs and Markov Equivalence]({{ '/documents/dags-markov-equivalence/' | relative_url }})
 
-[Estimation Methods for Incomplete Insurance Data](censoredEstimation.pdf){:target="_blank"}
+[Estimation Methods for Incomplete Insurance Data]({{ '/documents/censored-estimation/' | relative_url }})
 
-[Compound Poisson Applications in Actuarial Risk Modeling](CompoundPoisson.pdf){:target="_blank"}
+[Compound Poisson Applications in Actuarial Risk Modeling]({{ '/documents/compound-poisson/' | relative_url }})
 
 ## Projects at Brigham Young University- Hawaii
-[Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions](shaved_die.pdf){:target="_blank"}
+[Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions]({{ '/documents/irregular-dice/' | relative_url }})

@@ -4,6 +4,8 @@ project:
 book:
   title: "Selected Solutions to Boos and Stefanski"
   author: "Michael Throolin"
+  output-file: BoosStefanski
+  downloads: [pdf]
   chapters:
     - index.qmd
     - chapters/ch1.qmd
@@ -25,5 +27,11 @@ format:
     code-fold: true
     code-summary: "Show the code"
     jekyll: false
+  pdf:
+    documentclass: scrreprt
+    toc: true
+    number-sections: false
+    geometry:
+      - margin=1in
 
 

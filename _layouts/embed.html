@@ -1,0 +1,137 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+{% include _head.html %}
+<style>
+  #main article.embed-page {
+    display: block; float: none; width: auto; max-width: 75em;
+    margin: 0 auto 2em; padding: 0 1em;
+  }
+  .embed-back { font-size: .9em; margin: 0 0 .5em; }
+  .embed-back a { text-decoration: none; }
+  .embed-page h1 { margin-bottom: .3em; }
+  .embed-desc { margin: 0 0 1em; }
+  .embed-actions { display: flex; flex-wrap: wrap; gap: .6em; margin: 0 0 1.2em; }
+  .embed-btn {
+    display: inline-block; padding: .55em 1.1em; border-radius: 4px;
+    font-size: .95em; text-decoration: none !important; line-height: 1.2;
+    border: 2px solid {{ site.lowlight-color }};
+  }
+  .embed-btn.primary { background: {{ site.lowlight-color }}; color: #fff !important; }
+  .embed-btn.secondary { background: #fff; color: {{ site.lowlight-color }} !important; }
+  .embed-btn:hover { opacity: .85; }
+  .embed-frame {
+    display: block; width: 100%; height: calc(100vh - 7em); min-height: 32em;
+    border: 1px solid #ccc; border-radius: 4px; background: #fff;
+  }
+  .pdf-viewer {
+    background: #e6e6e6; border: 1px solid #ccc; border-radius: 4px;
+    padding: 1em; display: flex; flex-direction: column; align-items: center; gap: 1em;
+  }
+  .pdf-viewer canvas {
+    display: block; width: 100%; max-width: 60em; height: auto;
+    background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.25);
+  }
+  .pdf-status { color: #555; font-size: .95em; text-align: center; }
+</style>
+</head>
+
+<body class="page">
+{% include _browser-upgrade.html %}
+{% include _navigation.html %}
+
+<div id="main" role="main">
+  <article class="page embed-page">
+    <p class="embed-back"><a href="{{ '/documents/' | relative_url }}">&larr; Back to Work Samples</a></p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="embed-desc">{{ page.description }}</p>{% endif %}
+
+    {% assign pdf_url = page.pdf | relative_url %}
+    {% assign html_url = page.html | relative_url %}
+    <div class="embed-actions">
+      {% if page.pdf %}<a class="embed-btn primary" href="{{ pdf_url }}" download>Download PDF</a>{% endif %}
+      {% if page.html %}
+        <a class="embed-btn secondary" href="{{ html_url }}" target="_blank" rel="noopener">Open full page</a>
+      {% elsif page.pdf %}
+        <a class="embed-btn secondary" href="{{ pdf_url }}" target="_blank" rel="noopener">Open in new tab</a>
+      {% endif %}
+    </div>
+
+    {% if page.html %}
+      <iframe class="embed-frame" src="{{ html_url }}" title="{{ page.title }}" loading="lazy"></iframe>
+    {% elsif page.pdf %}
+      <div class="pdf-viewer" id="pdf-viewer" data-src="{{ pdf_url }}">
+        <p class="pdf-status" id="pdf-status">Loading document&hellip;</p>
+      </div>
+      <noscript><p>This viewer needs JavaScript. <a href="{{ pdf_url }}">Open the PDF</a> instead.</p></noscript>
+    {% endif %}
+
+    {{ content }}
+  </article>
+</div>
+
+<div class="footer-wrap">
+  <footer>
+    {% include _footer.html %}
+  </footer>
+</div>
+
+{% include _scripts.html %}
+
+{% if page.pdf and page.html == nil %}
+<script src="{{ '/assets/js/vendor/pdfjs/pdf.min.js' | relative_url }}"></script>
+<script>
+(function () {
+  var box = document.getElementById('pdf-viewer');
+  var status = document.getElementById('pdf-status');
+  var src = box.getAttribute('data-src');
+  function fail() {
+    status.innerHTML = 'The document could not be displayed here. <a href="' + src + '">Open the PDF</a> instead.';
+  }
+  if (!window.pdfjsLib) { fail(); return; }
+  pdfjsLib.GlobalWorkerOptions.workerSrc =
+    '{{ "/assets/js/vendor/pdfjs/pdf.worker.min.js" | relative_url }}';
+
+  pdfjsLib.getDocument(src).promise.then(function (pdf) {
+    status.remove();
+    var dpr = window.devicePixelRatio || 1;
+    var pages = [];
+    // Placeholders sized from page 1 so the scrollbar is right from the start
+    pdf.getPage(1).then(function (first) {
+      var vp1 = first.getViewport({ scale: 1 });
+      for (var i = 1; i <= pdf.numPages; i++) {
+        var c = document.createElement('canvas');
+        c.width = vp1.width; c.height = vp1.height;
+        c.setAttribute('aria-label', 'Page ' + i + ' of ' + pdf.numPages);
+        c.dataset.page = i;
+        box.appendChild(c);
+        pages.push(c);
+      }
+      function render(c) {
+        if (c.dataset.done) return;
+        c.dataset.done = '1';
+        pdf.getPage(+c.dataset.page).then(function (p) {
+          var cssWidth = c.clientWidth || box.clientWidth;
+          var base = p.getViewport({ scale: 1 });
+          var vp = p.getViewport({ scale: (cssWidth / base.width) * dpr });
+          c.width = vp.width; c.height = vp.height;
+          p.render({ canvasContext: c.getContext('2d'), viewport: vp });
+        });
+      }
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { render(e.target); io.unobserve(e.target); }
+          });
+        }, { rootMargin: '800px 0px' });
+        pages.forEach(function (c) { io.observe(c); });
+      } else {
+        pages.forEach(render);
+      }
+    });
+  }, fail);
+})();
+</script>
+{% endif %}
+</body>
+</html>
