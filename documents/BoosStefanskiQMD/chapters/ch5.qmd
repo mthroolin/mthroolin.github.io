@@ -1,5 +1,4 @@
 ---
-author: "Michael Throolin"
 title: "Chapter 5: Large Sample Theory: The Basics"
 ---
 ## 5.1
@@ -20,7 +19,6 @@ Var(\bar Y) &= \frac{1}{n^2}\left[\sum_{i=1}^n \sigma_i^2 + 2\sum_{i=1}^{n-1}\su
 $$
 Thus, by Theorem 5.3, $\bar Y - \bar \mu \overset p \to 0$ as $n \to \infty$. As, in this case, $\bar \mu = \mu$, it is shown that $\bar Y \overset p \to \mu$ as $n \to \infty$.
 
-\newpage
 
 ## 5.2
 
@@ -59,7 +57,6 @@ $$
 
 We have achieved a contradiction. Thus, there is no random variable $Y$ such that $Y_n \overset{p}{\to}Y$.
 
-\newpage
 
 ## 5.3
 
@@ -78,7 +75,6 @@ $$ \begin{aligned}
 
 Thus, $Y_n \overset p \to c$ by definition.
 
-\newpage
 ## 5.5
 
 Consider the simple linear regression setting, $Y_i = \alpha + \beta x_i + e_i, ~~~i=1,\dots, n$, where the $x_i$ are known constants and $e_1, \dots, e_n$ are iid with mean $0$ and finite variance $\sigma^2$. After a little algebra, the least squares estimator has the following representation, $\hat \beta - \beta = \frac{\sum_{i=1}^n (x_i-\bar x)e_i}{\sum_{i=1}^n (x_i-\bar x)^2}$. Using that representation, prove that $\hat \beta \overset p \to \beta$ as $n \to \infty$ if $\sum_{i=1}^n(x_i-\bar x)^2 \to \infty$
@@ -109,7 +105,6 @@ s_n^2 & \overset p \to \sigma^2 & (Example~5.12,~p.~ 227) \\
 \implies \frac{\bar X}{s_n} & \overset p \to \frac{\mu} \sigma & (Slutsky's~Theorem)
 \end{aligned}$$
 
-\newpage
 
 ## 5.24
 
@@ -144,7 +139,6 @@ $$\begin{aligned}
 &\sim AN \left( \begin{pmatrix} p_1 \\ p_2 \end{pmatrix},\left( \frac{1}{n_1 p_1(1-p_1)} + \frac{1}{n_2p_2(1-p_2) }\right)\right)\\
 \end{aligned}$$
 
-\newpage
 
 ## 5.27
 
@@ -175,7 +169,6 @@ g'(\boldsymbol \theta) =\begin{pmatrix} 1 & 0 \\ 0 & \frac{1}{2 \sqrt b} \\ \fra
 g'(\boldsymbol \theta)^T =\begin{pmatrix} 1 & 0 &  \frac{-\sqrt b}{a^2} \\ 0 & \frac{1}{2 \sqrt b} & \frac{1}{2a\sqrt b}\end{pmatrix} \\
  \end{aligned}$$
 
-\newpage
 ## 5.29
 
 In most of Chapter 5 we have dealt with iid samples of size $n$ of either univariate or multivariate random variables. Another situation of interest is when we have a number of different independent samples of different sizes. For simplicity, consider the case of two iid samples, $X_1, \dots, X_m$ and $Y_1, \dots Y_n$, with common variance $\sigma^2$ and under a null hypothesis they have a common mean, say $\mu$. Then the two-sample pooled t statistic is $$t_p = \frac{\bar X- \bar Y}{\sqrt{s_p^2(\frac{1}{m}+ \frac 1 n)}},$$ where $$s_p^2= \frac{(m-1)s_X^2 +(n-1)s_Y^2}{m+n-2}$$ and $$s_X^2 = \frac{1}{m-1} \sum_{i=1}^m (X_i-\bar X)^2,~~s_Y^2 = \frac{1}{n-1} \sum_{i=1}^n (X_i-\bar X)^2.$$ It can be shown that $t_p \overset d \to N(0,1)$ as $\min(m,n) \to \infty$. However, the proof is fairly tricky. Instead it is common to assume that both sample sizes go to 1 at a similar rate, i.e., $\lambda_{m,n} = m/(m+n) \to \lambda >0$ as $\min(m,n) \to \infty$. Under this assumption prove that $t_p \overset d \to N(0,1)$. Hint: show that $t_p = \left[\sqrt{1- \lambda_{m,n}}\sqrt m (\bar X-\mu)- \sqrt{1- \lambda_{m,n}}\sqrt n (\bar Y-\mu) \right]/s_p$.
@@ -207,7 +200,6 @@ t_p &= \frac{\sqrt{1-\lambda_{m,n}} \sqrt m(\bar X - \mu)- \sqrt{\lambda_{m,n}}\
 & \overset d \to N(0,1)
 \end{aligned}$$
 
-\newpage
 
 ## 5.32
 
@@ -236,7 +228,6 @@ Therefore, the correct approximating of T is $h_T =\left[\sum_{i=1}^k c_ih_i(X_j
 
 Thus, all conditions apply to use Theorem 5.23 and $\sqrt n\left(T -\sum_{i=1}^k c_i\theta_i \right) \overset d \to N\left(0,  \sum_{i=1}^k c_i^2 \sigma_{hi}^2\right)$. In other words, the limiting distribution of $T$ is $AN\left(0, \frac 1 n \sum_{i=1}^k c_i^2 \sigma_{hi}^2\right)$.
 
-\newpage
 
 ## 5.33
 
@@ -386,7 +377,6 @@ $$
 $$
 Which is the same  $h_k$ given in Theorem 5.24 (p. 243).
 
-\newpage
 
 ## 5.44
 
@@ -422,8 +412,6 @@ $$
 Thus, $h(x) = \frac{\psi (x- T(F))}{\int \psi' (t- T(F))dF(t)}$
 
 
-\newpage
-
 ## 5.45
 
 One representation of a "smooth" linear combination of order statistics is $T(F_n)$, where $T(F)= \int_0^1 J(p) F^{-1} (p)dp$, and $J$ is a weighting function. Using the results in Example 5.5.8j (p. 254), find the influence function $h(x)$.
@@ -449,7 +437,6 @@ h(x) &= -\int_0^1  J(p) \frac{\Delta (p)}{F'(p)} dp \\
 \end{aligned}
 $$
 
-\newpage
 
 ## 5.48
 
@@ -476,7 +463,6 @@ $$
 \implies \sqrt n \left(\mathbf {\bar X} - \boldsymbol  \mu \right)& \overset d \to \mathbf Y,~~~~Y \sim MVN(\mathbf 0, \boldsymbol \Sigma) & \text{by Cramer-Wold Device}
 \end{aligned}
 $$
-\newpage
 
 ## 5.52
 

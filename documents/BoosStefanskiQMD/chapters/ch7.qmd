@@ -1,14 +1,5 @@
 ---
-author: "Michael Throolin"
 title: "Chapter 7: M-Estimation (Estimating Equations)"
-format:
-  pdf:
-    mathspec: true
-geometry:
-  - left=.5in
-  - right=.5in
-  - top = .75in
-  - bottom = .5in
 ---
 
 ## 7.3
@@ -59,7 +50,6 @@ V &= A^{-1} B \{ A^{-1} \}^T ~~~~ Using~Microsoft~Mathematics \\
 -2(1+ \alpha) \beta & \left(2 + \frac 3 \alpha \right)\beta^2 \end{bmatrix}
 \end{aligned}$$
 
-\newpage 
 
 ### b.
 
@@ -112,7 +102,6 @@ ARE(\hat \beta_{MLE},\hat \beta_{MOM})|_{\alpha = 2.0} &= 3.45/(7/2) \approx 0.9
 
 As expected, the MLE is more efficient in all cases.
 
-\newpage
 
 ## 7.4
 
@@ -166,9 +155,6 @@ $$\begin{aligned}
 \end{aligned}$$
 
 
-
-
-\newpage
 ## 7.6
 
 (Delta Theorem via M-estimation). Suppose that $\boldsymbol{\hat \theta}$ is a b-dimensional M-estimator with defining function $\boldsymbol \psi(y, \boldsymbol \theta)$ such that the usual quantities $\mathbf A$ and $\mathbf B$ exist. Here we want to essentially reproduce Theorem 5.19 (p. 238) for $g(\boldsymbol{\hat \theta})$, where $g$ satisfies the assumptions of Theorem 5.19 and $b_n^2 \boldsymbol \Sigma = n^{-1} \mathbf V(\boldsymbol \theta)$, where $\mathbf V(\boldsymbol \theta )= \mathbf A(\boldsymbol \theta)^{-1} \mathbf B(\boldsymbol \theta)\{\mathbf A(\boldsymbol \theta)^{-1}\}^T$ So add the $\boldsymbol \psi$ function $g(\boldsymbol \theta) - \theta_{b+1}$ to $\boldsymbol \psi(y, \boldsymbol \theta)$, compute the relevant matrices, say $\mathbf {A}^* , \mathbf{B}^*,$ and $\mathbf{V}^*$, and show that the last diagonal element of $\mathbf{V}^*$ is $g'(\boldsymbol \theta) \mathbf V(\boldsymbol \theta)g'(\boldsymbol \theta)^T$.
@@ -245,7 +231,6 @@ $$\begin{aligned}
 &\overset p \to 0
 \end{aligned}$$
 
-\newpage
 
 ### b.
 

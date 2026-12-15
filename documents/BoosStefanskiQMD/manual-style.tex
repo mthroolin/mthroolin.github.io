@@ -1,0 +1,34 @@
+% Solutions-manual look for the PDF (used with solutions-manual.lua)
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{amssymb}
+\definecolor{manualaccent}{HTML}{1F4E79}
+
+% Shaded box for problem statements
+\newtcolorbox{problembox}{enhanced, breakable, sharp corners,
+  colback=manualaccent!5, colframe=manualaccent, boxrule=0pt, leftrule=2.5pt,
+  left=8pt, right=8pt, top=5pt, bottom=5pt, before skip=4pt, after skip=10pt}
+
+% Headings: problems in the accent colour, parts smaller
+\addtokomafont{chapter}{\color{manualaccent}}
+\addtokomafont{section}{\color{manualaccent}}
+\addtokomafont{subsection}{\normalsize}
+\RedeclareSectionCommand[beforeskip=-1.8\baselineskip, afterskip=.6\baselineskip]{section}
+\RedeclareSectionCommand[beforeskip=-1.0\baselineskip, afterskip=.3\baselineskip]{subsection}
+
+% Running header: chapter on the left, current problem on the right
+\usepackage[headsepline]{scrlayer-scrpage}
+\pagestyle{scrheadings}
+\clearpairofpagestyles
+\ihead{\leftmark}
+\ohead{\rightmark}
+\cfoot*{\pagemark}
+\setkomafont{pagehead}{\normalfont\small\itshape}
+\setkomafont{pagination}{\normalfont\small}
+
+% Let long derivations break across pages
+\usepackage{amsmath}
+\allowdisplaybreaks
+
+% Contents: make each whole line (title, dots and page number) a link
+\AtBeginDocument{\hypersetup{linktoc=all}}

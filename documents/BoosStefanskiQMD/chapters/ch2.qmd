@@ -1,11 +1,5 @@
 ---
-author: "Michael Throolin"
 title: "Chapter 2: Likelihood Construction and Estimation"
-geometry:
-      - top=0.75 in
-      - left=0.5in
-      - right=0.5in
-      - bottom=0.5in
 ---
 
 ## 2.1
@@ -50,7 +44,6 @@ $$
 &~~~~~~~~~~~~~~~~~~~~~~~+n \log\left(\frac{1}{\sigma^2\sqrt{2\pi}}\right)
 \end{aligned}$$
 
-\newpage
 
 ## 2.3
 
@@ -91,7 +84,6 @@ P(Y = y) &= \left(p+(1-p)e^{-\lambda}\right)^{I(y=0)}\left((1-p)\frac{\lambda^y 
 \left[\left( \frac{1-\pi}{1-e^{-\lambda}}\right)\frac{\lambda^y e^{-\lambda}}{y!}\right]^{I(y \in \mathbb{N}^+)}
 \end{aligned}
 $$
-\newpage
 
 ### b)
 
@@ -158,7 +150,6 @@ $$
 
  Thus, we need to maximize the same function we found in part b), which will be the solution to a non-simple linear equation involving $\bar{y}$.
 
-\newpage
 
 ## 2.4
 
@@ -242,7 +233,6 @@ Solution:
 
 Since $e^{\lambda}-1 > \lambda$, $\hat{\lambda}_{MLE_2}$ will always be more efficient. However, the distributional assumptions behind when to use which estimator are inherently different. $\hat{\lambda}_{MLE_2}$ presumes that we have presence-absence data, or zero inflated poisson data at the worst, and is looking to predict the number of land units with the absence of a species. However, if we know the data absolutely comes from a poisson distribution,  $\hat{\lambda}_{MLE_1}$ will fit the distributional assumptions better.
 
-\newpage
 
 ## 2.9
 
@@ -267,7 +257,6 @@ $$
 \end{aligned}
 $$
 
-\newpage
 
 ## 2.12
 For an iid sample $Y_1,\dots, Y_n$, Type II censoring occurs when we observe only the smallest $r$ values. For example, in a study of light bulb lifetimes, we might stop the study after the first $r=10$ bulbs have failed. Assuming a continuous distribution with density $f(y;\mathbf{\theta})$, the likelihood is just the joint density of the smallest $r$ order statistics evaluated at those order statistics: $$\mathcal L\left(\mathbf \theta; Y_{(1)}, \dots, Y_{(r)}\right) = \frac {n!}{(n-r)!}\left[\prod_{i=1}^r f\left(Y_{(i)}; \mathbf \theta \right) \right]\left[1-F\left(Y_{(r)}; \mathbf \theta \right)\right]^{n-r}$$ For this situation, let $f(y;\sigma) = e^{-y/\sigma}/\sigma$ and find the MLE of $\sigma$.
@@ -300,7 +289,6 @@ More generally, I can follow the same steps outside this specific situation to f
 
 $$\hat{\sigma}_{MLE} = \frac{(n-r)y_{(r)}+ \sum_{i=1}^{r}y_{(i)}}{r}$$
 
-\newpage
 
 ## 2.16
 
@@ -320,7 +308,6 @@ $$\begin{aligned}\mathcal L \left(\beta,\sigma,\lambda| \{Y_i, \mathbf x_i\}_{i=
 &= \left(\sqrt{2\pi}\sigma\right)^n \exp\left[-\sum_{i=1}^n \frac{ \left(Y_i^{(\lambda)} - \mathbf{x}_i^T\mathbf \beta \right)^2}{2 \sigma^2}  \right] \prod_{i=1}^n \left|\frac{\partial t^{(\lambda)}}{\partial t} \bigg\rvert_{t= Y_i} \right|
 \end{aligned}$$
 
-\newpage
 
 ## 2.20
 
@@ -353,7 +340,6 @@ Thus, $E(y) = b'(\theta) = \frac{ke^{\theta}}{1-e^\theta} = \frac{\frac{k\mu}{\m
 
 And, $Var(Y)= b''(\theta)= \frac{(1-e^\theta)ke^\theta - ke^\theta(-e^\theta)}{(1-e^\theta)^2}= \frac{\left(\frac{k}{\mu+k}\right)k\left(\frac{\mu}{\mu+k}\right)+ k\left(\frac{\mu}{\mu+k}\right)^2}{\left(\frac{k}{\mu+k}\right)^2}= \mu+ \frac{\mu^2}{k}$.
 
-\newpage
 
 ## 2.21
 
@@ -384,7 +370,6 @@ $$
 
 And, $b'(\theta) = \left(\frac{1}{-1/\theta}\right)\left(\frac{-1}{\theta^2}\right) = 1/\theta = \mu$.
 
-\newpage
 
 ## 2.22
 
@@ -428,7 +413,6 @@ $$
 \implies \hat \sigma^2 &= SSE/N
 \end{aligned}
 $$
-\newpage 
 
 ### b.
 
@@ -476,7 +460,6 @@ $$
 \implies \hat \sigma^2 &= GSSE(\boldsymbol \theta)/N \\
 \end{aligned}
 $$
-\newpage 
 
 ### d.
 
@@ -497,7 +480,6 @@ $$
 \end{aligned}
 $$
 
-\newpage
 ## 2.25
 
 If $\mathbf Y$ is from an exponential family where $(\mathbf W, \mathbf V)$ are jointly sufficient for $(\boldsymbol \theta_1, \boldsymbol \theta_2)$, then the conditional density of  $\mathbf W | \mathbf V$ is free of the nuisance parameter $\boldsymbol \theta_2$ and can be used as a conditional likelihood for estimating $\boldsymbol \theta_1$. In some cases it may be difficult to find the conditional density. However, from (2.19, p. 57) we have $$\frac{f_{\mathbf Y}(\mathbf y; \boldsymbol \theta_1, \boldsymbol \theta_2)}{f_{\mathbf V}(\mathbf y; \boldsymbol \theta_1, \boldsymbol \theta_2)}= f_{\mathbf{W|V}}(\mathbf{w|v}; \boldsymbol \theta_1).$$ Thus, if you know the density of $\mathbf Y$ and of $\mathbf V$, then you can get a conditional likelihood equation.
@@ -534,7 +516,6 @@ $$\begin{aligned}
 \implies \hat \sigma^2 &= \frac{\sum_{i=1}^n (Y_i- \bar Y)^2}{n-1}= SSE/(n-1) 
 \end{aligned}$$
 
-\newpage
 
 ## 2.26
 
@@ -628,7 +609,6 @@ $$
 &=\beta
 \end{aligned}
 $$
-\newpage
 
 ### e. 
 
@@ -659,7 +639,6 @@ $$
 
 Thus, $\left(\frac{y_i\beta}{\sigma_e^2}+\frac{ x_i}{\sigma^2}\right)$ is sufficient for $U_i$.
 
-\newpage
 
 ### f.
 
@@ -750,7 +729,6 @@ Ran out of time to finish problem. but just taking derivatives to find MLEs of c
 
 <!-- In trying to fit this into GLM framework, we will be stuck with a term $\theta\phi z$. This term must be in the fraction $z\theta_i/a(\phi)$ as it cannot be split into a function dependent only on the data and $\phi$. This means, $a(\phi)=1/\phi$. However, the terms $\log (\Gamma(\theta\phi)) + \log(\Gamma(\phi(1-\theta)))$ cannot factor out either $\theta$ or $\phi$. Thus, there is no plausible choice $b(\theta)$ to match the function $a$. Therefore, $f_Z(z;\theta(X;\beta),\phi)$ is not a generalized linear model. -->
 
-\newpage
 ## 2.35
 
 Derive the Fisher information matrix $\mathbf I(\boldsymbol \theta)$ for the reparameterized ZIP model:$$\begin{aligned} P(Y =0) = \pi\\ P(Y=y) = \left(\frac{1-\pi}{1-e^{-\lambda}}\right)\frac{\lambda^ye^{-y}}{y!} \end{aligned}$$
@@ -768,7 +746,6 @@ I(\theta) = - E \left[\frac{\partial S}{\partial (\pi,\lambda)} \right] &= -E\be
 &=\begin{pmatrix}\frac{1}{\pi}+\frac{1}{1-\pi} & 0 \\ 0& \left[\frac{-e^{-\lambda}}{1-e^{-\lambda}} + \frac{1}{(1-e^{-\lambda})\lambda} \right](1-\pi)\end{pmatrix}
 \end{aligned}$$
 
-\newpage
 ## 2.37
 
 Suppose that $Y_1, \dots, Y_n$ are iid from the one parameter exponential family $f(y;\theta)= \exp[yg(\theta)-b(\theta)+c(y)]$.
@@ -812,8 +789,6 @@ $$
 \end{aligned}
 $$
 
-
-\newpage
 
 ## 2.41
 
@@ -872,7 +847,6 @@ book
 
 The mean of the fisher information matrices that I simulated is printed above, with the fisher info the book describes right below it. These two matrices are very close together, which means the simulation supports the book's example.
 
-\newpage
 ## 2.43
 
 For the generalized linear model with link function $g$, not necessarily the canonical link, write down the likelihood function and show how to obtain the likelihood score equation, $$S(\boldsymbol \beta, \phi) = \sum_{i=1}^n \mathbf D_i \frac{(Y_i-\mu_i)}{Var(Y_i)}=0, \text{ where } \mathbf D_i =\mathbf D_i(\boldsymbol \beta) = \frac{\partial \mu_i(\boldsymbol \beta)}{\partial \boldsymbol \beta^T}$$ (In the above expression we have suppressed the dependence of $D_i$ and $\mu_i$ on $\boldsymbol \beta$.) The key idea used is the chain rule and the fact that the derivative of $\theta_i= b'^{-1}(\mu_i)$ with respect to $\mu_i$ is $1/b''(\theta_i)$.
@@ -891,7 +865,6 @@ S(\beta, \phi) &= \frac{y_ib''^{-1}(\mu_i)\mathbf D_i - b'(b'^{-1}(\mu_i))b''^{-
 $$
 
 
-\newpage
 ## 2.44
 
 Continuing the last problem, show that the Fisher information matrix for the $\boldsymbol \beta$ part of the generalized linear model is given by $$\bar{\mathbf I} ( \boldsymbol  \beta ) = \frac{1}{n} \sum_{i=1}^n \frac{\mathbf{D_i D_i}^T}{Var(Y_i)}$$ Here you can use either of two methods: a) take the expectation of the negative of the derivative of $S(\boldsymbol \beta, \phi)$, and noting that all the ugly derivatives drop out because $E(Y_i-\mu_i)=0$; or b) the individual summed components of $\mathbf{\bar I}(\boldsymbol \beta)$ can also be found using the cross-product definition of information in (2.39, p. 67).
@@ -908,8 +881,6 @@ $$
 &= \frac{1}{n}\sum_{i=1}^n \frac{\mathbf D_i \mathbf D_i^T}{Var(Y_i)} \\
 \end{aligned}
 $$
-
-\newpage
 
 
 ## 2.45
@@ -951,7 +922,6 @@ P(Z=1|Y=y) &= \frac{P(Z=1,Y=y)}{P(Y=y)}\\
 \end{aligned}
 $$
 
-\newpage
 
 ## 2.47
 
@@ -998,7 +968,6 @@ $$\begin{aligned}Q(\boldsymbol \theta,p_1,p_2,p_3,\boldsymbol \theta^v,p_1^v,p_2
 
 Where $\begin{aligned} w_{ij}^v= E_{(\boldsymbol \theta^v,p_1^v,p_2^v,p_3^v)}[Z_{ij}|Y_i]&= \frac{p_j^{v}f_j(Y_i,\boldsymbol \theta^v)}{\sum_{j=1}^n p_j^vf_j(Y_i,\boldsymbol \theta^v)}\end{aligned}$
 
-\newpage
 
 ## 2.48
 
@@ -1053,11 +1022,6 @@ $$\begin{aligned}
 \implies p^{v+1} &= w_i^v
 \end{aligned}$$
 
-
-
-
-
-\newpage
 
 ## 2.49
 
