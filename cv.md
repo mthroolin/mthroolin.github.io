@@ -5,7 +5,7 @@ layout: resume
  
 ## Summary
 
-I am studying towards a PhD in Population Health Sciences, with an emphasis in biostatistics at the University of Utah. I am currently funded through a Research Assistantship and a TL1 Predoctoral Fellowship (Mountain States ASCEND, NIH CTSA). 
+I am studying towards a PhD in Population Health Sciences, with an emphasis in biostatistics at the University of Utah. I am currently funded through a Research Assistantship and a TL1 Predoctoral Fellowship (Mountain States ASCEND, NIH CTSA). My research interests are causal inference, machine learning, and missing data; my current work develops weighting approaches for causal inference and extends them to heterogeneous treatment effects.
 
 ## Education
 
@@ -36,7 +36,9 @@ University of Washington
 `2023-Present`
 **Research Assistant**, University of Utah
 
-- Providing statistical support to papers published by the Department of Population Health Sciences.
+- Statistical programmer and methodology advisor, working alongside other statisticians in the Department of Population Health Sciences.
+- Studies of diabetes care in veterans: comparative effectiveness of SGLT2 inhibitors and GLP-1 receptor agonists on kidney and cardiovascular outcomes, kidney failure risk, treatment discontinuation, and automatic e-consults for rural patients.
+- Secondary analysis of the RED-AF shared decision-making trial in atrial fibrillation.
 
 `2021-2023`
 **Graduate Teaching Assistant**, Montana State University 
@@ -62,59 +64,60 @@ University of Washington
 - Besides math, tutored Java, C++, and Algorithms
 
 ## Publications {#publications}
+
 `2026`
-Hartsell SE, Wei G, Singh R, Throolin M, Nevers MR, Sarwal A, Derington CG, Curtis C, Boucher RE, Shen J, Drakos SG, Greene T, Beddhu S. Comparative Effectiveness of SGLT2i and GLP-1 RA on Kidney and Cardiovascular Outcomes by Kidney Failure Risk. Journal of the American Society of Nephrology. Published online January 13, 2026. doi: [10.1681/ASN.0000001016](https://doi.org/10.1681/ASN.0000001016)
+Sonar S, **Throolin M**, Smith S, Sago J, Selong ET, Adams N, Dibbert J, Quirk MD, Schaff NJ, Schwantje H, Posbergh CJ, Bimczok D. Limited efficacy of enrofloxacin against *Mesomycoplasma ovipneumoniae* infection in domestic lambs. *Frontiers in Veterinary Science* 2026;13:1944866. doi: [10.3389/fvets.2026.1944866](https://doi.org/10.3389/fvets.2026.1944866)
+
+`2026`
+Sarwal A, **Throolin M**, Wei G, Nevers M, Hartsell SE, Shen J, Boucher RE, Beddhu S. Impact of automatic e-consults on use of SGLT2i and GLP-1 RA in rural veterans with type 2 diabetes and chronic kidney disease. *Primary Care Diabetes* 2026;20(3):401-403. doi: [10.1016/j.pcd.2026.04.004](https://doi.org/10.1016/j.pcd.2026.04.004)
+
+`2026`
+Hartsell SE, Wei G, Singh R, **Throolin M**, Nevers MR, Sarwal A, Derington CG, Curtis C, Boucher RE, Shen J, Drakos SG, Greene T, Beddhu S. Comparative Effectiveness of SGLT2i and GLP-1 RA on Kidney and Cardiovascular Outcomes by Kidney Failure Risk. *Journal of the American Society of Nephrology* 2026;37:1733-1747. doi: [10.1681/ASN.0000001016](https://doi.org/10.1681/ASN.0000001016)
 
 `2025`
-Derington CG, Sarwal A, Wei G, Hartsell SE, Throolin M, Singh R, Nevers MR, Drakos SG, Greene T, Shen J, Beddhu S. Liraglutide vs Semaglutide vs Dulaglutide in Veterans With Type 2 Diabetes. JAMA Network Open. 2025;8(10):e2537297. doi: [10.1001/jamanetworkopen.2025.37297](https://doi.org/10.1001/jamanetworkopen.2025.37297)
+Derington CG, Sarwal A, Wei G, Hartsell SE, **Throolin M**, Singh R, Nevers MR, Katkam N, Takyi A, Chakravartula A, Babu P, Deshmukh VG, Boucher RE, Drakos S, Greene T, Shen J, Beddhu S. Liraglutide vs Semaglutide vs Dulaglutide in Veterans With Type 2 Diabetes. *JAMA Network Open* 2025;8(10):e2537297. doi: [10.1001/jamanetworkopen.2025.37297](https://doi.org/10.1001/jamanetworkopen.2025.37297)
 
 `2025`
-Jacobson BT, DeWit-Dibbert J, Zanca L,  Sonar S, Hardy C, **Throolin M**, Brewster P, Andujo K, Jones K, Sago J, Smith S, Bowen L, Bimczok D. Pathogen delivery route impacts disease severity in experimental Mycoplasma ovipneumoniae infection of domestic lambs. Vet Res 56, 10 (2025). doi: [10.1186/s13567-024-01439-y](https://doi.org/10.1186/s13567-024-01439-y)
+Jacobson BT, DeWit-Dibbert J, Zanca L, Sonar S, Hardy C, **Throolin M**, Brewster P, Andujo K, Jones K, Sago J, Smith S, Bowen L, Bimczok D. Pathogen delivery route impacts disease severity in experimental Mycoplasma ovipneumoniae infection of domestic lambs. *Veterinary Research* 56, 10 (2025). doi: [10.1186/s13567-024-01439-y](https://doi.org/10.1186/s13567-024-01439-y)
 
 `2024`
-Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sonar S, Zanca L, Schwarz ER, Bimczok D. Innovative Methodology for Antimicrobial Susceptibility Determination in Mycoplasma Biofilms. Microorganisms. 2024; 12(12):2650. doi: [10.3390/microorganisms12122650](https://doi.org/10.3390/microorganisms12122650)
+Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sonar S, Zanca L, Schwarz ER, Bimczok D. Innovative Methodology for Antimicrobial Susceptibility Determination in Mycoplasma Biofilms. *Microorganisms* 2024; 12(12):2650. doi: [10.3390/microorganisms12122650](https://doi.org/10.3390/microorganisms12122650)
 
 ## Abstracts
 
 `2025`
-Hartsell, S. E., Wei, G., Singh, R., Throolin, M. J., Nevers, M. R., Akramimoghadam, F., Derington, C. G., Sarwal, A., Boucher, R. E., Shen, J., Drakos, S., Greene, T., & Beddhu, S. (2025, November 7). Kidney failure risk modifies comparative effectiveness of SGLT2 inhibitors and GLP‑1 receptor agonists on cardiovascular‑kidney‑metabolic (CKM) events [Conference presentation abstract]. CKD: Identifying Risks and Optimizing Outcomes, Room 362A, Convention Center, Salt Lake City, UT, United States. [10.1681/ASN.2025gvpshbjk](https://doi.org/10.1681/ASN.2025gvpshbjk)
+Hartsell SE, Wei G, Singh R, **Throolin M**, Nevers MR, Akramimoghadam F, Derington CG, Sarwal A, Boucher RE, Shen J, Drakos S, Greene T, Beddhu S. Kidney failure risk modifies comparative effectiveness of SGLT2 inhibitors and GLP-1 receptor agonists on cardiovascular-kidney-metabolic (CKM) events. Abstract, ASN Kidney Week 2025, Houston, TX, November 2025. doi: [10.1681/ASN.2025gvpshbjk](https://doi.org/10.1681/ASN.2025gvpshbjk)
 
 `2025`
-Sarwal, A., Throolin, M. J., Wei, G., Singh, R., Shen, J., Nevers, M. R., Hartsell, S. E., Akramimoghadam, F., Ence, T. S., Boucher, R. E., & Beddhu, S. (2025, November 7). ESKD in veterans with type 2 diabetes: Comparative effectiveness of valproic acid and lamotrigine [Conference presentation abstract]. Diabetic Kidney Disease: Progression, Predictive Tools, Therapeutics, and Outcomes, Exhibit Hall, Convention Center, Salt Lake City, UT, United States. [https://doi.org/10.1681/ASN.20257cq92try](https://doi.org/10.1681/ASN.20257cq92try)
+Sarwal A, **Throolin M**, Wei G, Singh R, Shen J, Nevers MR, Hartsell SE, Akramimoghadam F, Ence TS, Boucher RE, Beddhu S. ESKD in veterans with type 2 diabetes: comparative effectiveness of valproic acid and lamotrigine. Abstract, ASN Kidney Week 2025, Houston, TX, November 2025. doi: [10.1681/ASN.20257cq92try](https://doi.org/10.1681/ASN.20257cq92try)
 
 `2025`
-Hartsell, S. E., Singh, R., Nevers, M. R., Wei, G., Derington, C. G., Throolin, M. J., Akramimoghadam, F., Ence, T. S., Sarwal, A., Drakos, S., & Beddhu, S. (2025, November 8). Sex differences in SGLT2 inhibitor and GLP-1 receptor agonist discontinuation in patients with and without CKD [Conference presentation abstract]. CKD: Advancing Epidemiology, Risk Factors, and Prevention, Room 362A, Convention Center, Salt Lake City, UT, United States. [https://doi.org/10.1681/ASN.20251ctrq6jw](https://doi.org/10.1681/ASN.20251ctrq6jw)
+Hartsell SE, Singh R, Nevers MR, Wei G, Derington CG, **Throolin M**, Akramimoghadam F, Ence TS, Sarwal A, Drakos S, Beddhu S. Sex differences in SGLT2 inhibitor and GLP-1 receptor agonist discontinuation in patients with and without CKD. Abstract, ASN Kidney Week 2025, Houston, TX, November 2025. doi: [10.1681/ASN.20251ctrq6jw](https://doi.org/10.1681/ASN.20251ctrq6jw)
 
 `2025`
-Hartsell, S. E., Wei, G., Singh, R., Throolin, M. J., Nevers, M. R., Sarwal, A., Derington, C. G., Katkam, N., Akramimoghadam, F., Boucher, R. E., Shen, J., Drakos, S., Cheung, A. K., Greene, T., & Beddhu, S. (2025, November 8). Impact of SGLT2 inhibitors and GLP-1 receptor agonists on kidney failure risk prediction [Conference presentation abstract]. CKD: SGLT2 Inhibitors and GLP-1 RAs for Kidney Health, Exhibit Hall, Convention Center, Salt Lake City, UT, United States. [https://doi.org/10.1681/ASN.2025b720vjd3](https://doi.org/10.1681/ASN.2025b720vjd3)
+Hartsell SE, Wei G, Singh R, **Throolin M**, Nevers MR, Sarwal A, Derington CG, Katkam N, Akramimoghadam F, Boucher RE, Shen J, Drakos S, Cheung AK, Greene T, Beddhu S. Impact of SGLT2 inhibitors and GLP-1 receptor agonists on kidney failure risk prediction. Abstract, ASN Kidney Week 2025, Houston, TX, November 2025. doi: [10.1681/ASN.2025b720vjd3](https://doi.org/10.1681/ASN.2025b720vjd3)
 
 `2025`
-Derington, C. G., Sarwal, A., Wei, G., Hartsell, S. E., Throolin, M. J., Singh, R., Nevers, M. R., Drakos, S., Greene, T., Shen, J., & Beddhu, S. (2025, November 8). Comparative effectiveness of liraglutide, semaglutide, and dulaglutide on kidney outcomes [Conference presentation abstract]. CKD: SGLT2 Inhibitors and GLP-1 RAs for Kidney Health, Exhibit Hall, Convention Center, Salt Lake City, UT, United States. [https://doi.org/10.1681/ASN.202533kyg5gr](https://doi.org/10.1681/ASN.202533kyg5gr)
+Derington CG, Sarwal A, Wei G, Hartsell SE, **Throolin M**, Singh R, Nevers MR, Drakos S, Greene T, Shen J, Beddhu S. Comparative effectiveness of liraglutide, semaglutide, and dulaglutide on kidney outcomes. Abstract, ASN Kidney Week 2025, Houston, TX, November 2025. doi: [10.1681/ASN.202533kyg5gr](https://doi.org/10.1681/ASN.202533kyg5gr)
 
 `2025`
-Kolomaya AE, Christensen J, **Throolin M**, Witt DM, Barnes GD, Cameron KA, Passman R, Noseworthy P, Cavanaugh KL, Fagerlin A, Steinberg BA, Ozanne EM. "Patient Values and Anticoagulant Decisions in Atrial Fibrillation: a Secondary Analysis of the RED-AF Shared Decision-Making Trial." Poster presentation at the 2025 American Heart Association EPI|Lifestyle Scientific Sessions, New Orleans, LA, March 2025. [https://doi.org/10.1161/cir.151.suppl_1.P1019](https://doi.org/10.1161/cir.151.suppl_1.P1019)
+Kolomaya AE, Christensen J, **Throolin M**, Witt DM, Barnes GD, Cameron KA, Passman R, Noseworthy P, Cavanaugh KL, Fagerlin A, Steinberg BA, Ozanne EM. Patient values and anticoagulant decisions in atrial fibrillation: a secondary analysis of the RED-AF shared decision-making trial. Poster, American Heart Association EPI|Lifestyle Scientific Sessions, New Orleans, LA, March 2025. doi: [10.1161/cir.151.suppl_1.P1019](https://doi.org/10.1161/cir.151.suppl_1.P1019)
 
 `2024`
-Jacobson BT, Sebrell TA, Zanca L, DeWit J, Sonar S, Hardy C, **Throolin M**, Brewster P, Andujo K, Jones K, Jones S, Bowen L, Sago J, Smith S, Bimczok D.
-Pathogen delivery route impacts disease severity in Mycoplasma ovipneumoniae and Mannheimia haemolytica coinfection.
-Conference of Research Workers in Animal Diseases, January 2024
+Jacobson BT, Sebrell TA, Zanca L, DeWit J, Sonar S, Hardy C, **Throolin M**, Brewster P, Andujo K, Jones K, Jones S, Bowen L, Sago J, Smith S, Bimczok D. Pathogen delivery route impacts disease severity in Mycoplasma ovipneumoniae and Mannheimia haemolytica coinfection. Conference of Research Workers in Animal Diseases, January 2024.
 
 `2023`
-Jacobson BT, DeWit J, Zanca L, Adams N, Jones K, **Throolin M**, Hardy C, Jones S, Kaker A, Sebrell A, Jutila M,  Rynda-Apple A, Bimczok D.
-Health effects of Mycoplasma respiratory coinfection in a domestic sheep model.
-NIH Institute of Translational Health Sciences Summit, May 2023
+Jacobson BT, DeWit J, Zanca L, Adams N, Jones K, **Throolin M**, Hardy C, Jones S, Kaker A, Sebrell A, Jutila M, Rynda-Apple A, Bimczok D. Health effects of Mycoplasma respiratory coinfection in a domestic sheep model. NIH Institute of Translational Health Sciences Summit, May 2023.
 
 `2016`
-Barino K, **Throolin M**.
-[Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions](/documents/shaved_die.pdf){:target="_blank"}.
-BYU-H Undergraduate Research Conference May 2016
+Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions](/documents/irregular-dice/). Poster, BYU–Hawaii Undergraduate Research Conference, May 2016.
 
 ## Volunteer Experience
 
 `2017-2019`
 **Missionary-Portugal**, The Church of Jesus Christ of Latter-day Saints
 
-- Provided free tutoring in high school and college level mathematics (in portuguese).
+- Provided free tutoring in high school and college level mathematics (in Portuguese).
 - Trained missionaries on use of geocoding scripts when switching from paper to electronic databases
 - Led weekly training meetings for a group of six missionaries
 - Taught English as a second language regularly.
@@ -126,6 +129,9 @@ BYU-H Undergraduate Research Conference May 2016
 - Created activities for club members in combinatorics, probability, algebra, number theory, game theory, and topology.
 
 ## Awards
+`2025-Present`
+**Mountain States ASCEND TL1 Predoctoral Fellowship (NIH CTSA)**, University of Utah
+
 `2022`
 **Math/Science Scholarships**, Montana State University
 
