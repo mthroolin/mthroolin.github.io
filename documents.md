@@ -28,7 +28,7 @@ Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sona
 My solutions, written for Advanced Statistical Inference, 2023–2024.
 
 [The Impact of Neurobehavior on Feeding Outcomes in Neonates with CHD]({{ '/documents/neonate-feeding/' | relative_url }})  
-Group project with Brenna Kelly, Haojia Li, Yidan Zhang and Julia Bohman, December 2023.
+Statistical consulting class project with Brenna Kelly, Haojia Li, Yidan Zhang and Julia Bohman, December 2023. Reanalysis of data from [Gakenheimer-Smith et al., *J Pediatr* 2019](https://doi.org/10.1016/j.jpeds.2019.06.047).
 
 ## MS Research (Montana State University)
 
