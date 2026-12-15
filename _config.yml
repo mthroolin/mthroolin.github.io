@@ -43,7 +43,6 @@ owner:
   weibo: #username
   flickr: #username
   codepen: #username
-  disqus-shortname: #username
   resume: https://mthroolin.github.io/documents/Throolin_Resume.pdf #link to a resume
 
 # The following adjust the accents for your site. If you would like to further edit colors, fonts, font sizes, etc.

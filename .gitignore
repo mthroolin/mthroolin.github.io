@@ -1,6 +1,7 @@
-_site/*
-.sass-cache/*
-.idea/*
+_site/
+.sass-cache/
+.jekyll-cache/
+.idea/
 
 # Rendered by GitHub Actions from documents/BoosStefanskiQMD -- do not commit
 documents/BoosStefanski/
