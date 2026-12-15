@@ -76,6 +76,7 @@
     <h1>{{ page.title }}</h1>
     {% if page.description %}<p class="embed-desc">{{ page.description }}</p>{% endif %}
     {% if page.source_url %}<p class="embed-desc">Reanalysis of data from the published study: <a href="{{ page.source_url }}" target="_blank" rel="noopener">{{ page.source_text }}</a></p>{% endif %}
+    {% if page.source_note %}<p class="embed-desc">{{ page.source_note }}</p>{% endif %}
 
     {% if page.html %}
       <iframe class="embed-frame" id="embed-frame" src="{{ html_url }}" title="{{ page.title }}"></iframe>
