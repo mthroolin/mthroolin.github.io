@@ -91,7 +91,7 @@ $$
 
 ### b)
 
-Let  $n_0$ represent the number of samples in an iid sample of size $n$. Assuming the complete data is available, show that the likelihood factors into two pieces and that $\hat{\pi} = n_0/n$. Also show that the MLE for $\lambda$ is the solution to a simple nonlinear equation involving $\bar{Y}_+$.
+For an iid sample of size $n$, let $n_0$ be the number of zeroes in the sample. Assuming the complete data is available, show that the likelihood factors into two pieces and that $\hat{\pi} = n_0/n$. Also show that the MLE for $\lambda$ is the solution to a simple nonlinear equation involving $\bar{Y}_+$.
 
 Solution:
 
@@ -240,7 +240,7 @@ Since $e^{\lambda}-1 > \lambda$, $\hat{\lambda}_{MLE_2}$ will always be more eff
 
 ## 2.9
 
-The sample $Y_1,\dots, Y_n$ is iid with distribution $F_Y(y;p_o,p_1,\alpha, \beta)= p_0I(0 \leq y) + (1-p_0-p_1)F(y;\alpha,\beta) + p_1I(y\geq 1)$, where $F(y;\alpha,\beta)$ is the beta distribution. Use the $2h$ method to show that the likelihood is $p_0^{n_0}p_1^{n_1}(1-p_0-p_1)^{n-n_0-n_1} \prod_{0<Y_i<1} f(Y_i;\alpha,\beta)$.
+The sample $Y_1,\dots, Y_n$ is iid with distribution $F_Y(y;p_0,p_1,\alpha, \beta)= p_0I(0 \leq y) + (1-p_0-p_1)F(y;\alpha,\beta) + p_1I(y\geq 1)$, where $F(y;\alpha,\beta)$ is the beta distribution. Use the $2h$ method to show that the likelihood is $p_0^{n_0}p_1^{n_1}(1-p_0-p_1)^{n-n_0-n_1} \prod_{0<Y_i<1} f(Y_i;\alpha,\beta)$.
 
 Solution:
 
@@ -296,7 +296,7 @@ $$\hat{\sigma}_{MLE} = \frac{(n-r)y_{(r)}+ \sum_{i=1}^{r}y_{(i)}}{r}$$
 
 ## 2.16
 
-The standard Box-Cox regression model (Box and Cox 1964) assumes that after transformation of the observed $Y_i$ to $Y_i^{(\lambda)}$. we have the linear model $$ Y_i^{(\lambda)} = \mathbf{x_i^T \beta} + e_i,~~~~~ i =1,\dots,n $$ where $Y_i$ is assumed positive and the $x_i$ $i= 1, \dots, n$. In addition assume that $e_1,\dots,e_n$ are iid normal$(0, \sigma^2)$ errors. Recall that the Box-Cox transformation is defined in Problem 2.1 (p. 107) and is strictly increasing for all $\lambda$ Show that the likelihood is $$\mathcal L \left(\beta,\sigma,\lambda| \{Y_i, \mathbf x_i\}_{i=1}^n \right) = \left(\sqrt{2\pi}\sigma\right)^n \exp\left[-\sum_{i=1}^n \frac{ \left(Y_i^{(\lambda)} - \mathbf{x}_i^T\mathbf \beta \right)^2}{2 \sigma^2}  \right] \prod_{i=1}^n \left|\frac{\partial t^{(\lambda)}}{\partial t} \bigg\rvert_{t= Y_i} \right|$$
+The standard Box-Cox regression model (Box and Cox 1964) assumes that after transformation of the observed $Y_i$ to $Y_i^{(\lambda)}$ we have the linear model $$ Y_i^{(\lambda)} = \mathbf{x_i^T \beta} + e_i,~~~~~ i =1,\dots,n $$ where $Y_i$ is assumed positive and the $\mathbf x_i$ are known constants, $i= 1, \dots, n$. In addition assume that $e_1,\dots,e_n$ are iid normal$(0, \sigma^2)$ errors. Recall that the Box-Cox transformation is defined in Problem 2.1 (p. 107) and is strictly increasing for all $\lambda$. Show that the likelihood is $$\mathcal L \left(\beta,\sigma,\lambda| \{Y_i, \mathbf x_i\}_{i=1}^n \right) = \left(\sqrt{2\pi}\sigma\right)^n \exp\left[-\sum_{i=1}^n \frac{ \left(Y_i^{(\lambda)} - \mathbf{x}_i^T\mathbf \beta \right)^2}{2 \sigma^2}  \right] \prod_{i=1}^n \left|\frac{\partial t^{(\lambda)}}{\partial t} \bigg\rvert_{t= Y_i} \right|$$
 
 Solution:
 
@@ -467,7 +467,7 @@ $$
 
 ### d.
 
-Continuing part c), the REML approach is to transform to $\mathbf V = A^T \mathbf Y$, where the $N \times p$ columns of $A$ are linearly independent and $A^T X =0$ so that $\mathbf V$ is $MN(0;A^T \Sigma A)$ A special choice of $A$ leads to the REML log likelihood $$-\frac{N-p}{2}\log(2\pi) -(N-p)\log \sigma - \frac{1}{2} \log |X^T Q(\boldsymbol{\theta} )^{-1}X|-\frac{1}{2} \log |Q(\boldsymbol{\theta})| - \frac{GSSE(\boldsymbol{\theta})}{2 \sigma^2}.$$ To connect with part b), let $Q(\boldsymbol{\theta})$ be the identity matrix and find the maximum likelihood estimator of $\sigma^2$.
+Continuing part c), the REML approach is to transform to $\mathbf V = A^T \mathbf Y$, where the $N - p$ columns of $A$ are linearly independent and $A^T X =0$ so that $\mathbf V$ is $MN(0;A^T \Sigma A)$ A special choice of $A$ leads to the REML log likelihood $$-\frac{N-p}{2}\log(2\pi) -(N-p)\log \sigma - \frac{1}{2} \log |X^T Q(\boldsymbol{\theta} )^{-1}X|-\frac{1}{2} \log |Q(\boldsymbol{\theta})| - \frac{GSSE(\boldsymbol{\theta})}{2 \sigma^2}.$$ To connect with part b), let $Q(\boldsymbol{\theta})$ be the identity matrix and find the maximum likelihood estimator of $\sigma^2$.
 
 Solution:
 
@@ -486,7 +486,7 @@ $$
 
 ## 2.25
 
-If $\mathbf Y$ is from an exponential family where $(\mathbf W, \mathbf V)$ are jointly sufficient for $(\boldsymbol \theta_1, \boldsymbol \theta_2)$, then the conditional density of  $\mathbf W | \mathbf V$ is free of the nuisance parameter $\boldsymbol \theta_2$ and can be used as a conditional likelihood for estimating $\boldsymbol \theta_1$. In some cases it may be difficult to find the conditional density. However, from (2.19, p. 57) we have $$\frac{f_{\mathbf Y}(\mathbf y; \boldsymbol \theta_1, \boldsymbol \theta_2)}{f_{\mathbf V}(\mathbf y; \boldsymbol \theta_1, \boldsymbol \theta_2)}= f_{\mathbf{W|V}}(\mathbf{w|v}; \boldsymbol \theta_1).$$ Thus, if you know the density of $\mathbf Y$ and of $\mathbf V$, then you can get a conditional likelihood equation.
+If $\mathbf Y$ is from an exponential family where $(\mathbf W, \mathbf V)$ are jointly sufficient for $(\boldsymbol \theta_1, \boldsymbol \theta_2)$, then the conditional density of  $\mathbf W | \mathbf V$ is free of the nuisance parameter $\boldsymbol \theta_2$ and can be used as a conditional likelihood for estimating $\boldsymbol \theta_1$. In some cases it may be difficult to find the conditional density. However, from (2.19, p. 57) we have $$\frac{f_{\mathbf Y}(\mathbf y; \boldsymbol \theta_1, \boldsymbol \theta_2)}{f_{\mathbf V}(\mathbf v; \boldsymbol \theta_1, \boldsymbol \theta_2)}= f_{\mathbf{W|V}}(\mathbf{w|v}; \boldsymbol \theta_1).$$ Thus, if you know the density of $\mathbf Y$ and of $\mathbf V$, then you can get a conditional likelihood equation.
 
 
 ### a.
@@ -554,11 +554,11 @@ $$ \begin{aligned}
 $$
 Therefore, $E(s_X^2)= s_U^2 + \sigma^2 E \left(\frac{\sum_{i=1}^n(Z_i- \bar Z)^2}{n-1} \right) =s_U^2 + \sigma^2$.
 
-**For the remainder of this problem assume that $s_U^2 \to \sigma_U^2$ as $n \to \infty$ and that $s_X^2$ converges in probability to $\sigma_U^2$. (Note that even though $\{U_i\}_1^n$ are parameters it still makes sense to talk about their sample variance, and denoting the limit of $s_U^2$ as $n \to \infty$ by $\sigma_U^2$ is simply a matter of convenience).**
+**For the remainder of this problem assume that $s_U^2 \to \sigma_U^2$ as $n \to \infty$ and that $s_X^2$ converges in probability to $\sigma_U^2 + \sigma^2$. (Note that even though $\{U_i\}_1^n$ are parameters it still makes sense to talk about their sample variance, and denoting the limit of $s_U^2$ as $n \to \infty$ by $\sigma_U^2$ is simply a matter of convenience).**
 
 ### b.
 
-Show that the estimate of slope from the least squares regression of $\{Y_i\}_1^n$ on $\{X_i\}_1^n$ (call it $\hat{\beta}_{Y|X}$ is not consistent for $\beta$ as $n \to \infty$). This shows that it is not OK to simply ignore the measurement error in the predictor variable.
+Show that the estimate of slope from the least squares regression of $\{Y_i\}_1^n$ on $\{X_i\}_1^n$ (call it $\hat{\beta}_{Y|X}$) is not consistent for $\beta$ as $n \to \infty$. This shows that it is not OK to simply ignore the measurement error in the predictor variable.
 
 Solution:
 
@@ -736,7 +736,7 @@ Ran out of time to finish problem. but just taking derivatives to find MLEs of c
 
 ## 2.35
 
-Derive the Fisher information matrix $\mathbf I(\boldsymbol \theta)$ for the reparameterized ZIP model:$$\begin{aligned} P(Y =0) = \pi\\ P(Y=y) = \left(\frac{1-\pi}{1-e^{-\lambda}}\right)\frac{\lambda^ye^{-y}}{y!} \end{aligned}$$
+Derive the Fisher information matrix $\mathbf I(\boldsymbol \theta)$ for the reparameterized ZIP model:$$\begin{aligned} P(Y =0) &= \pi\\ P(Y=y) &= \left(\frac{1-\pi}{1-e^{-\lambda}}\right)\frac{\lambda^ye^{-y}}{y!}, ~~ y=1,2,\dots \end{aligned}$$
 
 Solution:
 
@@ -892,7 +892,7 @@ $$
 
 ## 2.45
 
-Suppose that $X_1$ and $X_2$ are independent and continuous random variables with densities $f_1$ and $f_2$, respectively. $Z$ is a Bernoulli($p$) random variable and independent of $X_1$ and $X_2$. Define $Y= ZX_1 +(1-ZX_2)$.
+Suppose that $X_1$ and $X_2$ are independent and continuous random variables with densities $f_1$ and $f_2$, respectively. $Z$ is a Bernoulli($p$) random variable and independent of $X_1$ and $X_2$. Define $Y= ZX_1 +(1-Z)X_2$.
 
 ### a)
 
@@ -932,7 +932,7 @@ $$
 
 ## 2.47
 
-A mixture of three component densities has the form $$f(y;\boldsymbol \theta, \mathbf p) = p_1f_1(y;\boldsymbol \theta) + p_2f_2(y;\boldsymbol \theta) + p_3f_3(y;\boldsymbol \theta),$$ where $p_1= p_2 = p_3 = 1$. We observe an iid sample $Y_1,\dots, Y_n$ from $f(y;\boldsymbol \theta, \mathbf p )$.
+A mixture of three component densities has the form $$f(y;\boldsymbol \theta, \mathbf p) = p_1f_1(y;\boldsymbol \theta) + p_2f_2(y;\boldsymbol \theta) + p_3f_3(y;\boldsymbol \theta),$$ where $p_1+ p_2 + p_3 = 1$. We observe an iid sample $Y_1,\dots, Y_n$ from $f(y;\boldsymbol \theta, \mathbf p )$.
 
 ### a.
 
@@ -1033,7 +1033,7 @@ $$\begin{aligned}
 
 ## 2.49
 
-Recall that the ZIP model is just a mixture of densities $f(y;\lambda, p) =pf_1(y)+(1-p)f_2(y;\lambda)$ where $$\begin{aligned}f_1(y)=I(y=0)~&~~~~~~~~~f_2(y;\lambda)= \frac{\lambda^ye^{-\lambda}}{y!}~&~~y=0,1,2,\dots\end{aligned}$$ Lambert (1992) used it to model product defects as a function of covariates. In the “perfect” state, no defects occur ($P(Y_i= 0)= 0$), whereas in the “imperfect” state, the number of defects $Y_i$ follows a Poisson$(\lambda)$ distribution. The author used the EM Algorithm as follows (except we won’t do the more complicated modeling with covariates.) Let $Z_i = 1$ if the product is in the perfect state and $Z_i = 0$ for the imperfect state. Recall that the contribution to the complete data likelihood for a pair $(Y_i,Z_i)$ is $[pf_1(Y_i)]^{Z_i}[(1-p)f_2(Y_i;\lambda)]^{1-Z_i}$ (and here note that the first part reduces to $p^{Z_i}$ because $f_1$ is a point mass at 0).
+Recall that the ZIP model is just a mixture of densities $f(y;\lambda, p) =pf_1(y)+(1-p)f_2(y;\lambda)$ where $$\begin{aligned}f_1(y)=I(y=0)~&~~~~~~~~~f_2(y;\lambda)= \frac{\lambda^ye^{-\lambda}}{y!}~&~~y=0,1,2,\dots\end{aligned}$$ Lambert (1992) used it to model product defects as a function of covariates. In the “perfect” state, no defects occur ($P(Y_i= 0)= 1$), whereas in the “imperfect” state, the number of defects $Y_i$ follows a Poisson$(\lambda)$ distribution. The author used the EM Algorithm as follows (except we won’t do the more complicated modeling with covariates.) Let $Z_i = 1$ if the product is in the perfect state and $Z_i = 0$ for the imperfect state. Recall that the contribution to the complete data likelihood for a pair $(Y_i,Z_i)$ is $[pf_1(Y_i)]^{Z_i}[(1-p)f_2(Y_i;\lambda)]^{1-Z_i}$ (and here note that the first part reduces to $p^{Z_i}$ because $f_1$ is a point mass at 0).
 
 ### a. E step.
 

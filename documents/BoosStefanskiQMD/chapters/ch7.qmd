@@ -197,9 +197,9 @@ The $g'(\hat {\boldsymbol \theta})$ is $AN \left( \boldsymbol \theta_0, \frac{g'
 
 ## 7.7
 
-The generalized method of moments (GMM) is an important estimation method found mainly in the econometrics literature and closely related to M-estimatiion. Suppose that we have iid random variables $Y_1, \dots, Y_n$ and a $p$ dimensional unknown parameter $\boldsymbol \theta$. The key idea is that there are a set of $g \geq p$ possible estimating equations
+The generalized method of moments (GMM) is an important estimation method found mainly in the econometrics literature and closely related to M-estimation. Suppose that we have iid random variables $Y_1, \dots, Y_n$ and a $p$ dimensional unknown parameter $\boldsymbol \theta$. The key idea is that there are a set of $q \geq p$ possible estimating equations
 $$\frac 1 n \sum_{i=1}^n \psi_j (Y_i; \boldsymbol \theta) = 0, ~~~~~~~j=1, \dots, q$$
-motivated by the fact that $E_{\psi_j}(Y_1; \boldsymbol \theta_0)$ where $\boldsymbol \theta_0$ is the true value. These motivating zero expectations come from the theory in the subject area being studied. But notice that if $q > p$, then we have too many equations. The GMM approach is to minimize the objective function
+motivated by the fact that $E\,\psi_j(Y_1; \boldsymbol \theta_0) = 0$, $j=1,\dots,q$, where $\boldsymbol \theta_0$ is the true value. These motivating zero expectations come from the theory in the subject area being studied. But notice that if $q > p$, then we have too many equations. The GMM approach is to minimize the objective function
 
 $$T= \left[\frac 1 n \sum_{i=1}^n \boldsymbol \psi (Y_i; \boldsymbol \theta)\right]^T \mathbf W \left[\frac 1 n \sum_{i=1}^n \boldsymbol \psi (Y_i; \boldsymbol \theta)\right]$$
 

@@ -108,7 +108,7 @@ s_n^2 & \overset p \to \sigma^2 & (Example~5.12,~p.~ 227) \\
 
 ## 5.24
 
-When two independent binomials, $X_1$ is binomial$(n_1,p_1)$ and $X_2$ is binomial$(n_2,p_2)$, are put in the form of a $2\times 2$ table (see Example 5.31, p. 240), then one often estimates the odds ratio $$\theta = \frac{\frac{p_1}{1-p_1}}{\frac{p_2}{1-p_2}} = \frac{p_1(1-p_2)}{p_2(1-p_1)}.$$ The estimate $\hat \theta$ is obtained by inserting $\hat{p_1} = X_1/n_1$ and $\hat p_2 = X_2/n_2$ in the above expression. Show that $\log(\hat \theta)$ has asymptotic variance $$\frac{1}{n_1p_1(1-p_1)}+\frac{1}{n_1p_2(1-p_2)}.$$
+When two independent binomials, $X_1$ is binomial$(n_1,p_1)$ and $X_2$ is binomial$(n_2,p_2)$, are put in the form of a $2\times 2$ table (see Example 5.31, p. 240), then one often estimates the odds ratio $$\theta = \frac{\frac{p_1}{1-p_1}}{\frac{p_2}{1-p_2}} = \frac{p_1(1-p_2)}{p_2(1-p_1)}.$$ The estimate $\hat \theta$ is obtained by inserting $\hat{p_1} = X_1/n_1$ and $\hat p_2 = X_2/n_2$ in the above expression. Show that $\log(\hat \theta)$ has asymptotic variance $$\frac{1}{n_1p_1(1-p_1)}+\frac{1}{n_2p_2(1-p_2)}.$$
 
 Solution:
 
@@ -171,7 +171,7 @@ g'(\boldsymbol \theta)^T =\begin{pmatrix} 1 & 0 &  \frac{-\sqrt b}{a^2} \\ 0 & \
 
 ## 5.29
 
-In most of Chapter 5 we have dealt with iid samples of size $n$ of either univariate or multivariate random variables. Another situation of interest is when we have a number of different independent samples of different sizes. For simplicity, consider the case of two iid samples, $X_1, \dots, X_m$ and $Y_1, \dots Y_n$, with common variance $\sigma^2$ and under a null hypothesis they have a common mean, say $\mu$. Then the two-sample pooled t statistic is $$t_p = \frac{\bar X- \bar Y}{\sqrt{s_p^2(\frac{1}{m}+ \frac 1 n)}},$$ where $$s_p^2= \frac{(m-1)s_X^2 +(n-1)s_Y^2}{m+n-2}$$ and $$s_X^2 = \frac{1}{m-1} \sum_{i=1}^m (X_i-\bar X)^2,~~s_Y^2 = \frac{1}{n-1} \sum_{i=1}^n (X_i-\bar X)^2.$$ It can be shown that $t_p \overset d \to N(0,1)$ as $\min(m,n) \to \infty$. However, the proof is fairly tricky. Instead it is common to assume that both sample sizes go to 1 at a similar rate, i.e., $\lambda_{m,n} = m/(m+n) \to \lambda >0$ as $\min(m,n) \to \infty$. Under this assumption prove that $t_p \overset d \to N(0,1)$. Hint: show that $t_p = \left[\sqrt{1- \lambda_{m,n}}\sqrt m (\bar X-\mu)- \sqrt{1- \lambda_{m,n}}\sqrt n (\bar Y-\mu) \right]/s_p$.
+In most of Chapter 5 we have dealt with iid samples of size $n$ of either univariate or multivariate random variables. Another situation of interest is when we have a number of different independent samples of different sizes. For simplicity, consider the case of two iid samples, $X_1, \dots, X_m$ and $Y_1, \dots Y_n$, with common variance $\sigma^2$ and under a null hypothesis they have a common mean, say $\mu$. Then the two-sample pooled t statistic is $$t_p = \frac{\bar X- \bar Y}{\sqrt{s_p^2(\frac{1}{m}+ \frac 1 n)}},$$ where $$s_p^2= \frac{(m-1)s_X^2 +(n-1)s_Y^2}{m+n-2}$$ and $$s_X^2 = \frac{1}{m-1} \sum_{i=1}^m (X_i-\bar X)^2,~~s_Y^2 = \frac{1}{n-1} \sum_{i=1}^n (Y_i-\bar Y)^2.$$ It can be shown that $t_p \overset d \to N(0,1)$ as $\min(m,n) \to \infty$. However, the proof is fairly tricky. Instead it is common to assume that both sample sizes go to $\infty$ at a similar rate, i.e., $\lambda_{m,n} = m/(m+n) \to \lambda >0$ as $\min(m,n) \to \infty$. Under this assumption prove that $t_p \overset d \to N(0,1)$. Hint: show that $t_p = \left[\sqrt{1- \lambda_{m,n}}\sqrt m (\bar X-\mu)- \sqrt{\lambda_{m,n}}\sqrt n (\bar Y-\mu) \right]/s_p$.
 
 Solution:
 
@@ -355,7 +355,7 @@ I have shown $$g(\hat \theta_1, \hat \theta_2) - g(\theta_1, \theta_2) = \frac 1
 
 ## 5.42
 
-Thinking of the $k^{th}$ central moment as a functional, $T_k(F)= \int (t-\mu)^k d F(t)$, show that the Gateaux derivative is given by $T_k(F;\Delta) = \int \left\{t-T_1(F)\right\}^k d \Delta(t) - T_1(F;\Delta) \int k \left\{t-T_1(F) \right\}^{k-1} d F(t)$, where $T_1(F;\Delta) = \int t d \Delta(t)$ is the Gateaux derivative for the mean functional diven in Example 5.5.8i (p.253). Then, substitute $\Delta(t)= \delta_x(t)- F(t)$ and obtain $h_k$ given in Theorem 5.24 (p. 243).
+Thinking of the $k^{th}$ central moment as a functional, $T_k(F)= \int (t-\mu)^k d F(t)$, show that the Gateaux derivative is given by $T_k(F;\Delta) = \int \left\{t-T_1(F)\right\}^k d \Delta(t) - T_1(F;\Delta) \int k \left\{t-T_1(F) \right\}^{k-1} d F(t)$, where $T_1(F;\Delta) = \int t d \Delta(t)$ is the Gateaux derivative for the mean functional given in Example 5.5.8i (p.253). Then, substitute $\Delta(t)= \delta_x(t)- F(t)$ and obtain $h_k$ given in Theorem 5.24 (p. 243).
 
 Solution:
 
@@ -442,7 +442,7 @@ $$
 
 ## 5.48
 
-Use Theorem 5.4 (p. 219), the univariate CLT and Theorem 5.31 (p. 256) to prove Theorem 5.7 (p. 255, the multivariate CLT).  Perhaps it is easier to use an alternate statement of the conclusion of the univariate CLT than given in Theorem 5.4: $\sqrt n (\bar X - \mu) \overset d \to Y$, where $Y \sim N(0,\sigma^2)$.
+Use Theorem 5.4 (p. 219), the univariate CLT and Theorem 5.31 (p. 256) to prove Theorem 5.7 (p. 225, the multivariate CLT).  Perhaps it is easier to use an alternate statement of the conclusion of the univariate CLT than given in Theorem 5.4: $\sqrt n (\bar X - \mu) \overset d \to Y$, where $Y \sim N(0,\sigma^2)$.
 
 Solution:
 
