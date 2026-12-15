@@ -22,13 +22,13 @@
     {% include _author-bio.html %}
   </div>
   <article class="page">
-    <div class="cv-print-header">
+    {% if page.url == '/cv/' %}<div class="cv-print-header">
       <p class="cv-name">{{ site.owner.name }}</p>
       <p>{{ site.owner.email }} &middot; mthroolin.github.io &middot; linkedin.com/in/{{ site.owner.linkedin }} &middot; github.com/mthroolin</p>
-    </div>
+    </div>{% endif %}
     <div class="cv-title-row">
       <h1>{{ page.title }}</h1>
-      <p class="cv-download"><a href="{{ '/documents/Throolin_CV.pdf' | relative_url }}" download><i class="fa fa-file-pdf-o"></i> Download PDF</a></p>
+      {% if page.url == '/cv/' %}<p class="cv-download"><a href="{{ '/documents/Throolin_CV.pdf' | relative_url }}" download><i class="fa fa-file-pdf-o"></i> Download PDF</a></p>{% endif %}
     </div>
 
    <div class="resume">
