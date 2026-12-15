@@ -156,6 +156,41 @@ a:hover {
 }
 @media print { .resume .coursework li, .coursework li { background: none; } }
 
+/* CV: download button, and the layout used for the PDF */
+.cv-title-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4em 1.2em; margin-bottom: 1em; }
+.cv-title-row h1 { margin: 0 !important; }
+.cv-download { margin: 0; }
+.cv-download a {
+  display: inline-block; padding: .35em .9em; border-radius: 4px; font-size: .9em;
+  background: $lowlightcolor; color: #fff !important; text-decoration: none; border: 0;
+}
+.cv-print-header { display: none; }
+@media print {
+  @page { size: letter; margin: .6in .65in; }
+  .navigation-wrapper, .article-author-side, .footer-wrap, .cv-download { display: none !important; }
+  #main { border: 0; margin: 0; padding: 0; }
+  #main article.page { float: none; width: 100%; margin: 0; padding: 0; }
+  body { font-size: 10.5pt; }
+  .cv-print-header { display: block; text-align: center; margin-bottom: .6em; border-bottom: 2px solid $highlightcolor; padding-bottom: .4em; }
+  .cv-print-header p { margin: 0; font-size: 9.5pt; }
+  .cv-print-header .cv-name { font-size: 20pt; font-weight: 700; }
+  .cv-title-row { display: none !important; }
+  h2 { break-after: avoid; page-break-after: avoid; }
+  .resume p, .resume li { break-inside: avoid; }
+  a { color: inherit !important; text-decoration: none !important; }
+  a[href]:after { content: none !important; }
+  /* tighter spacing on paper */
+  .resume h2 { margin: .9em 0 .35em; }
+  .resume p { margin: 0 0 .45em; }
+  .resume ul { margin: .1em 0 .5em 0; padding-left: 1.3em; width: auto; box-sizing: border-box; }
+  .coursework ul { padding-left: 0 !important; }
+  .resume li { margin: 0; }
+  /* dates: plain right-aligned text instead of grey code boxes */
+  .resume code { background: none !important; border: 0 !important; padding: 0 !important;
+    font-family: inherit !important; font-size: 9.5pt !important; color: #444 !important; }
+  .coursework, .coursework .coursework-school { break-inside: avoid; page-break-inside: avoid; }
+  .coursework .coursework-school { break-after: avoid; page-break-after: avoid; margin: .5em 0 .3em; }
+}
 /* Publication entries on Work Samples: title first */
 .pub-scroll p.pub { margin: 0 0 1.1em; line-height: 1.35; }
 .pub-scroll .pub-title { display: block; font-weight: 700; }

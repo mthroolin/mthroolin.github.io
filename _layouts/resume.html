@@ -22,7 +22,14 @@
     {% include _author-bio.html %}
   </div>
   <article class="page">
-    <h1>{{ page.title }}</h1>
+    <div class="cv-print-header">
+      <p class="cv-name">{{ site.owner.name }}</p>
+      <p>{{ site.owner.email }} &middot; mthroolin.github.io &middot; linkedin.com/in/{{ site.owner.linkedin }} &middot; github.com/mthroolin</p>
+    </div>
+    <div class="cv-title-row">
+      <h1>{{ page.title }}</h1>
+      <p class="cv-download"><a href="{{ '/documents/Throolin_CV.pdf' | relative_url }}" download><i class="fa fa-file-pdf-o"></i> Download PDF</a></p>
+    </div>
 
    <div class="resume">
       {{ content }}
