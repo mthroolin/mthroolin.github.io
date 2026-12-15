@@ -63,7 +63,7 @@
     {% assign pdf_url = page.pdf | relative_url %}
     {% assign html_url = page.html | relative_url %}
     <div class="embed-bar" id="embed-bar">
-    <p class="embed-back"><a href="{{ '/documents/' | relative_url }}">&larr; Back to Work Samples</a></p>
+    <p class="embed-back"><a href="{{ page.back_url | default: '/documents/' | relative_url }}">&larr; {{ page.back_text | default: 'Back to Work Samples' }}</a></p>
     <div class="embed-actions">
       {% if page.pdf %}<a class="embed-btn primary" href="{{ pdf_url }}" download>Download PDF</a>{% endif %}
       {% if page.html %}
