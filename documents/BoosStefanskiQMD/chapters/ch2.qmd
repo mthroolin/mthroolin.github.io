@@ -17,6 +17,8 @@ Derive the log likelihood $\ell_n(\mu,\sigma, \lambda | \mathbf{Y})$ of the obse
 
 Solution:
 
+$Y^{(\lambda)}$ is the Box–Cox transformation [@box1964analysis].
+
 $$ \begin{aligned}
 P\left(\frac{Y^{(\lambda)}-1} \lambda \leq \frac{y^{(\lambda)}-1} \lambda  \right) &= P\left(Y^{(\lambda)}\leq \frac{y^{(\lambda)}-1} \lambda \right)  & \text{for } \lambda \neq0\\
 &=  \Phi \left(\frac{\frac{y^{(\lambda)}-1} \lambda  - \mu}{\sigma} \right) \\
@@ -796,6 +798,8 @@ Use simulation to verify that the information matrix for Example 2.21 (p. 78) is
 
 Solution:
 
+The log-likelihood function in the code below follows @hyde1999boxcox.
+
 ```{r}
 library(numDeriv)
 set.seed(11062023)
@@ -808,7 +812,7 @@ fisher_info = list()
 
 # Define log-likelihood function of box-cox transformation
 # Source: Scott Hyde master's thesis, Montana State University
-#https://math.montana.edu/grad_students/writing-projects/Pre-2000/99hyde.pdf
+# https://math.montana.edu/jobo/writing/documents/hyde.pdf
 
 log_likelihood <- function(params, y) {
   mu = params[1]

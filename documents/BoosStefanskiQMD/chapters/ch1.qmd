@@ -24,7 +24,7 @@ Thus $n\hat{\sigma}^2_{\hat{\lambda}}$ is a consistent estimator of $n{\sigma}^2
 
 Now for the other estimator,
 
-Let $\epsilon > 0$,
+Let $\epsilon > 0$. The inequality step below is Chebyshev's inequality [see @casella2002statistical, p. 233]:
 
 $$
 \begin{aligned}
@@ -34,7 +34,7 @@ $$
 &= \lim_{n \to \infty}Pr(|s^2 - n \, var(\bar{Y}) | \geq \epsilon) \\
 &=\lim_{n \to \infty}Pr(|s^2 - n (\lambda/n)| \geq \epsilon) \\
 &= \lim_{n \to \infty}Pr(|s^2 - \lambda | \geq \epsilon) \\
-&\leq \frac{E[s^2-\lambda]^2}{\epsilon^2} & \overset{\text{by Chebychev's Inequality}}{\text{(see page 233 Cassella-Berger )}} \\ \\
+&\leq \frac{E[s^2-\lambda]^2}{\epsilon^2} & \text{by Chebyshev's inequality} \\ \\
 &= \frac{Var(s^2)}{\epsilon^2}
 \end{aligned}
 $$

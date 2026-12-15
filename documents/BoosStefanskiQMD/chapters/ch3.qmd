@@ -382,7 +382,7 @@ a_j-m_{1j}\left(\frac{n_{1j}}{t_j}\right)
 \left[\sum_{j=1}^k a_j-m_{1j}\left(\frac{n_{1j}}{t_j}\right)\right]^2
 \end{aligned}$$
 
-And the score statistic follows (matching Wikipedia, not the book **OUR CLASS CONCLUDED TEXTBOOK HAS ERROR FROM A PAPER THAT HAD A TYPO**):
+And the score statistic follows. This is the score-test form of the Mantel–Haenszel statistic [@mantel1959statistical]; the usual Mantel–Haenszel version conditions on the table margins and has $t_j^2(t_j-1)$ where this has $t_j^3$. It does not match the book: **our class concluded the textbook has an error carried over from a paper that had a typo**.
 
 $$\begin{aligned}
 T_S &= \overset \sim S(\beta_j, \beta_{k+1})^T [\overset \sim I_{T,22} -\overset \sim I_{T,21} \overset \sim I_{T,11}^{-1} \overset \sim I_{T,12} ]^{-1}\overset \sim S(\beta_j, \beta_{k+1})\\
