@@ -165,7 +165,9 @@ $$
 In sampling land areas for counts of an animal species, we obtain an iid sample
 of counts $Y_1, \dots, ,Y_n$, where each $Y_i$ has a Poisson distribution with parameter $\lambda$
 
-### a) Derive the maximum likelihood estimator of $\lambda$. Call it $\hat{\lambda}_{MLE_1}$
+### a)
+
+Derive the maximum likelihood estimator of $\lambda$. Call it $\hat{\lambda}_{MLE_1}$.
 
 Solution:
 
@@ -496,7 +498,7 @@ $$
 $$
 
 \newpage
-## 2.25 
+## 2.25
 
 If $\mathbf Y$ is from an exponential family where $(\mathbf W, \mathbf V)$ are jointly sufficient for $(\boldsymbol \theta_1, \boldsymbol \theta_2)$, then the conditional density of  $\mathbf W | \mathbf V$ is free of the nuisance parameter $\boldsymbol \theta_2$ and can be used as a conditional likelihood for estimating $\boldsymbol \theta_1$. In some cases it may be difficult to find the conditional density. However, from (2.19, p. 57) we have $$\frac{f_{\mathbf Y}(\mathbf y; \boldsymbol \theta_1, \boldsymbol \theta_2)}{f_{\mathbf V}(\mathbf y; \boldsymbol \theta_1, \boldsymbol \theta_2)}= f_{\mathbf{W|V}}(\mathbf{w|v}; \boldsymbol \theta_1).$$ Thus, if you know the density of $\mathbf Y$ and of $\mathbf V$, then you can get a conditional likelihood equation.
 
@@ -749,7 +751,7 @@ Ran out of time to finish problem. but just taking derivatives to find MLEs of c
 <!-- In trying to fit this into GLM framework, we will be stuck with a term $\theta\phi z$. This term must be in the fraction $z\theta_i/a(\phi)$ as it cannot be split into a function dependent only on the data and $\phi$. This means, $a(\phi)=1/\phi$. However, the terms $\log (\Gamma(\theta\phi)) + \log(\Gamma(\phi(1-\theta)))$ cannot factor out either $\theta$ or $\phi$. Thus, there is no plausible choice $b(\theta)$ to match the function $a$. Therefore, $f_Z(z;\theta(X;\beta),\phi)$ is not a generalized linear model. -->
 
 \newpage
-## 2.35.
+## 2.35
 
 Derive the Fisher information matrix $\mathbf I(\boldsymbol \theta)$ for the reparameterized ZIP model:$$\begin{aligned} P(Y =0) = \pi\\ P(Y=y) = \left(\frac{1-\pi}{1-e^{-\lambda}}\right)\frac{\lambda^ye^{-y}}{y!} \end{aligned}$$
 

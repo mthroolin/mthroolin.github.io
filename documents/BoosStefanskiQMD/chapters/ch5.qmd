@@ -146,7 +146,9 @@ $$\begin{aligned}
 
 \newpage
 
-## 5.27 a)
+## 5.27
+
+### a)
 
 For an iid sample $Y_1,\dots, Y_n$, consider finding the asymptotic joint distribution of $(\bar Y, s_n, s_n/ \bar Y)$ using Theorem 5.20 (p. 239) and (5.34, p. 256). Find the matrices  $\mathbf{g'(\boldsymbol \theta)}$ and $\boldsymbol \Sigma$ used to compute the asymptotic covariance $\mathbf{g'(\boldsymbol \theta) \boldsymbol \Sigma g'(\boldsymbol \theta)^T}$.
 
@@ -207,6 +209,35 @@ t_p &= \frac{\sqrt{1-\lambda_{m,n}} \sqrt m(\bar X - \mu)- \sqrt{\lambda_{m,n}}\
 
 \newpage
 
+## 5.32
+
+Suppose that $\hat \theta_1, \dots, \hat \theta_k$ each satisfy the assumptions of Theorem 5.23 (p. 242): $$\hat \theta_i - \theta_i = \frac 1 n \sum_{j=1}^n h_i(X_j) + R_{in},~~~\sqrt n R_{in} \overset p \to 0,$$ and $E[h_i(X_1)] = 0$ and $var[h_i(X_1)] = \sigma_{hi}^2 < \infty$. Let $T = \sum_{i=1}^k c_i \hat \theta_i$ for any set of constants $c_1, \dots, c_k$. Find the correct approximating function $h_T$ for $T$, show that Theorem 5.23 may be used (verify directly without using later theorems), and find the limiting distribution of $T$.
+
+Solution:
+
+$$\begin{aligned}
+\hat \theta_i - \theta_i &= \frac 1 n \sum_{j=1}^n h_i(X_j) + R_{in},~~~\sqrt n R_{in} \overset p \to 0 \\
+\implies c_i(\hat \theta_i - \theta_i) &= c_i\left(\frac 1 n \sum_{j=1}^n h_i(X_j) + R_{in} \right),~~~\sqrt n R_{in} \overset p \to 0 \\
+\implies c_i \hat \theta_i - c_i\theta_i &= \frac 1 n \sum_{j=1}^n c_ih_i(X_j) + c_iR_{in},~~~\sqrt n R_{in} \overset p \to 0 \\
+\end{aligned}$$
+
+Note that $c_i \sqrt nR_{in} \overset p \to 0$ by Slutsky's Theorem.
+$E[c_i h_i (X_i)] = 0$, $Var[c_i h_i (X_1)] = c_i^2 \sigma_{hi}^2 < \infty$.
+
+$$\begin{aligned}
+c_i \hat \theta_i - c_i\theta_i &= \frac 1 n \sum_{j=1}^n c_ih_i(X_j) + c_iR_{in},~~~\sqrt n c_iR_{in} \overset p \to 0 \\
+\implies \sum_{i=1}^k c_i \hat \theta_i - c_i\theta_i &= \sum_{i=1}^k \frac 1 n \sum_{j=1}^n c_ih_i(X_j) + c_iR_{in},~~~\sqrt n c_iR_{in} \overset p \to 0 \\
+\implies T -\sum_{i=1}^k c_i\theta_i &= \frac 1 n \sum_{j=1}^n \left(\left[\sum_{i=1}^k c_ih_i(X_j) \right] + \left[\sum_{i=1}^k c_iR_{in} \right]\right),~~~\sqrt n c_iR_{in} \overset p \to 0 \\
+\end{aligned}$$
+
+As $\left[\sum_{i=1}^k c_iR_{in} \right] \overset p \to 0$ because a finite sum of random variables that converge in probability to zero will converge in probability to 0 by Slutsky's Theorem.
+
+Therefore, the correct approximating of T is $h_T =\left[\sum_{i=1}^k c_ih_i(X_j) \right]$, which has mean 0 and variance $\sum_{i=1}^k c_i^2 \sigma_{hi}^2 < \infty$.
+
+Thus, all conditions apply to use Theorem 5.23 and $\sqrt n\left(T -\sum_{i=1}^k c_i\theta_i \right) \overset d \to N\left(0,  \sum_{i=1}^k c_i^2 \sigma_{hi}^2\right)$. In other words, the limiting distribution of $T$ is $AN\left(0, \frac 1 n \sum_{i=1}^k c_i^2 \sigma_{hi}^2\right)$.
+
+\newpage
+
 ## 5.33
 
 Let $(X_1,Y_1),\dots ,(X_n,Y_n)$ be iid pairs with $E(X_1) = \mu_1$, $E(Y_1) =\mu_2$, $Var(X_1) = \sigma_1^2$, $Var(Y_1) = \sigma_2^2$, and $Cov(X_1, Y_1) = \sigma_{12}$.
@@ -219,7 +250,9 @@ Solution:
 
 By Central Limit theorem, $(\bar X, \bar Y)^T$is $AN\left( \begin{pmatrix} \mu_1 \\ \mu_2 \end{pmatrix}, \begin{pmatrix} \sigma_1^2 & \sigma_{12} \\ \sigma_{12} & \sigma_2^2 \end{pmatrix} \bigg/n \right)$.
 
-### b. Suppose that $\mu_1=\mu_2=0$ and let $T = (\bar X)(\bar Y)$. Show that $nT \overset d \to Q$ as $n \to \infty$ and describe the random variable Q.
+### b.
+
+Suppose that $\mu_1=\mu_2=0$ and let $T = (\bar X)(\bar Y)$. Show that $nT \overset d \to Q$ as $n \to \infty$ and describe the random variable $Q$.
 
 Solution:
 
@@ -281,35 +314,6 @@ g\begin{pmatrix} \bar X \\ {\bar Y} \end{pmatrix} - g\begin{pmatrix} {0} \\ \mu_
 \implies  \sqrt n  \bar X {\bar Y}  &=  \mu_2(\sqrt n \bar X) +\sqrt n R_n \\
 & \overset d \to N(0, \sigma_1^2 + \mu_2^2)
 \end{aligned}$$
-
-## 5.32
-
-Suppose that $\hat \theta_1, \dots, \hat \theta_k$ each satisfy the assumptions of Theorem 5.23 (p. 242): $$\hat \theta_i - \theta_i = \frac 1 n \sum_{j=1}^n h_i(X_j) + R_{in},~~~\sqrt n R_{in} \overset p \to 0,$$ and $E[h_i(X_1)] = 0$ and $var[h_i(X_1)] = \sigma_{hi}^2 < \infty$. Let $T = \sum_{i=1}^k c_i \hat \theta_i$ for any set of constants $c_1, \dots, c_k$. Find the correct approximating function $h_T$ for $T$, show that Theorem 5.23 may be used (verify directly without using later theorems), and find the limiting distribution of $T$.
-
-Solution:
-
-$$\begin{aligned}
-\hat \theta_i - \theta_i &= \frac 1 n \sum_{j=1}^n h_i(X_j) + R_{in},~~~\sqrt n R_{in} \overset p \to 0 \\
-\implies c_i(\hat \theta_i - \theta_i) &= c_i\left(\frac 1 n \sum_{j=1}^n h_i(X_j) + R_{in} \right),~~~\sqrt n R_{in} \overset p \to 0 \\
-\implies c_i \hat \theta_i - c_i\theta_i &= \frac 1 n \sum_{j=1}^n c_ih_i(X_j) + c_iR_{in},~~~\sqrt n R_{in} \overset p \to 0 \\
-\end{aligned}$$
-
-Note that $c_i \sqrt nR_{in} \overset p \to 0$ by Slutsky's Theorem.
-$E[c_i h_i (X_i)] = 0$, $Var[c_i h_i (X_1)] = c_i^2 \sigma_{hi}^2 < \infty$.
-
-$$\begin{aligned}
-c_i \hat \theta_i - c_i\theta_i &= \frac 1 n \sum_{j=1}^n c_ih_i(X_j) + c_iR_{in},~~~\sqrt n c_iR_{in} \overset p \to 0 \\
-\implies \sum_{i=1}^k c_i \hat \theta_i - c_i\theta_i &= \sum_{i=1}^k \frac 1 n \sum_{j=1}^n c_ih_i(X_j) + c_iR_{in},~~~\sqrt n c_iR_{in} \overset p \to 0 \\
-\implies T -\sum_{i=1}^k c_i\theta_i &= \frac 1 n \sum_{j=1}^n \left(\left[\sum_{i=1}^k c_ih_i(X_j) \right] + \left[\sum_{i=1}^k c_iR_{in} \right]\right),~~~\sqrt n c_iR_{in} \overset p \to 0 \\
-\end{aligned}$$
-
-As $\left[\sum_{i=1}^k c_iR_{in} \right] \overset p \to 0$ because a finite sum of random variables that converge in probability to zero will converge in probability to 0 by Slutsky's Theorem.
-
-Therefore, the correct approximating of T is $h_T =\left[\sum_{i=1}^k c_ih_i(X_j) \right]$, which has mean 0 and variance $\sum_{i=1}^k c_i^2 \sigma_{hi}^2 < \infty$.
-
-Thus, all conditions apply to use Theorem 5.23 and $\sqrt n\left(T -\sum_{i=1}^k c_i\theta_i \right) \overset d \to N\left(0,  \sum_{i=1}^k c_i^2 \sigma_{hi}^2\right)$. In other words, the limiting distribution of $T$ is $AN\left(0, \frac 1 n \sum_{i=1}^k c_i^2 \sigma_{hi}^2\right)$.
-
-\newpage
 
 ## 5.40
 
