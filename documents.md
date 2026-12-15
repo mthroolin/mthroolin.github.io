@@ -30,16 +30,11 @@ My solutions, written for Advanced Statistical Inference, 2023–2024.
 [The Impact of Neurobehavior on Feeding Outcomes in Neonates with CHD]({{ '/documents/neonate-feeding/' | relative_url }})  
 Group project with Brenna Kelly, Haojia Li, Yidan Zhang and Julia Bohman, December 2023.
 
-## Projects at Montana State University
+## MS Research (Montana State University)
 
 [An Introduction to Directed Acyclic Graphs and Markov Equivalence]({{ '/documents/dags-markov-equivalence/' | relative_url }})  
 MS writing project, May 2023.
 
-[Estimation Methods for Incomplete Insurance Data]({{ '/documents/censored-estimation/' | relative_url }})  
-Mathematical Statistics final project with Noah Gblonyah and Seth Okyere, April 2022.
-
-[Compound Poisson Applications in Actuarial Risk Modeling]({{ '/documents/compound-poisson/' | relative_url }})  
-Mathematical Statistics final project with Noah Gblonyah and Seth Okyere, December 2021.
 
 ## Undergraduate Research (Brigham Young University–Hawaii)
 

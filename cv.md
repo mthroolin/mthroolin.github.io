@@ -27,10 +27,6 @@ Brigham Young University- Hawaii
 **AA General Studies**, 
 Shoreline Community College
 
-`2013 - 2014`
-**No Degree, Mathematics**, 
-University of Washington
-
 ## Employment History
 
 `2023-Present`
@@ -147,13 +143,7 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 `2014`
 **Dean's List**, University of Washington
 
-`2013`
-**Vigil Honor**, Order of the Arrow-Boy Scouts of America
-
-`2012`
-**Eagle Scout**, Boy Scouts of America
-
-## Transcript Summary
+## Graduate Coursework
 
 <style>
 .table-wrapper {
@@ -206,13 +196,6 @@ tr:nth-child(even) {
 | Multivariate Analysis | 2022  | Montana State University |
 | Mathematical Statistics | 2021-2022  | Montana State University |
 | Linear Models/Regression Analysis | 2021-2022  | Montana State University |
-| Computational Theory | 2016 | Brigham Young University-Hawaii |
-| Algorithms and Complexity | 2016 | Brigham Young University-Hawaii |
-| Numerical Methods | 2015-2016 | Brigham Young University-Hawaii |
-| Real Analysis | 2015-2016 | Brigham Young University-Hawaii |
-| Abstract Algebra | 2015-2016 | Brigham Young University-Hawaii |
-| Differential Equations | 2014| University of Washington |
-| Multivariate Calculus | 2014| University of Washington |
 
 </div>
 
