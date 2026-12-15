@@ -1,0 +1,18 @@
+/* Solutions-manual look for the HTML book (used with solutions-manual.lua) */
+h2.problem, .problem > h2 {
+  color: #1f4e79;
+  border-bottom: 1px solid #dbe3ec;
+  padding-bottom: .25rem;
+  margin-top: 2.5rem;
+}
+.problem-statement {
+  background: #f3f6fa;
+  border-left: 4px solid #1f4e79;
+  border-radius: 0 4px 4px 0;
+  padding: .75rem 1rem;
+  margin: .5rem 0 1rem;
+}
+.problem-statement > :last-child { margin-bottom: 0; }
+.solution-label, .part-label { color: #1f4e79; }
+.problem-statement + p, .problem-statement + div { margin-top: 0; }
+.qed { text-align: right; color: #1f4e79; margin: -.25rem 0 1rem; }

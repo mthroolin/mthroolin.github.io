@@ -1,5 +1,4 @@
 ---
-author: "Michael Throolin"
 title: "Chapter 6: Large Sample Results for Likelihood-Based Methods"
 ---
 
@@ -87,7 +86,6 @@ I(\sigma) &= E([\partial \log f(Y;\theta)/\partial \theta]^2) \\
 &= E[-\partial^2 \log f(Y_1;\theta)/\partial \theta^2]
 \end{aligned}$$
 
-\newpage
 
 ## 6.3
 
@@ -117,8 +115,6 @@ $$\begin{aligned}
 &=\int\left[\frac \partial {\partial \theta} f(y;\theta)\right] dy
 \end{aligned}$$
 
-
-\newpage
 
 ## 6.6
 
@@ -153,6 +149,4 @@ $$
 Thus, the approximation by averages of $\hat \theta_{MLE}$ is:
 $$\hat \theta -\theta =\frac 1 n \sum_{i=1}^n \frac{\partial \log f(Y_i; \theta)/\partial \theta}{I(\theta)} + R_n$$
 And $\sqrt n (\hat \theta -\theta) \overset d \to N(0, I^{-1}(\theta))$ by Theorem 5.23 (p.242).
-
-
 

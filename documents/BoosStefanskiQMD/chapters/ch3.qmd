@@ -1,10 +1,5 @@
 ---
-author: "Michael Throolin"
 title: "Chapter 3: Likelihood-Based Tests and Confidence Regions"
-geometry:
-      - top=30mm
-      - left=20mm
-      - heightrounded
 ---
 
 ## 3.6
@@ -52,7 +47,6 @@ T_S &= \hat \lambda_{RMLE}^T H(\hat \theta_{RMLE})I_T^{-1}(\hat \theta_{RMLE})  
 \end{aligned}$$
 
 
-\newpage
 ## 3.8
 
 Suppose that $Y_1,\dots, Y_{n_1}$ are iid from a $N(\mu_1,\sigma^2)$ distribution, $X_1,\dots,X_{n_2}$ are iid from a $N(\mu_2,\sigma^2)$ distribution, the samples are independent of each other, and we desire to test $H_0:\mu_1=\mu_2$.
@@ -112,7 +106,6 @@ $$
 &= \sigma^2_{MLE}+\frac{n_1(\bar Y- \mu)^2+n_2(\bar X- \mu)^2  }{n_1+n_2}
 \end{aligned}$$
 
-\newpage
 Thus, the Wald Statistic is:
 
 $$\begin{aligned}
@@ -148,7 +141,6 @@ T_S &= \hat \lambda_{RMLE}^T H(\hat \theta_{RMLE})I_T^{-1}(\hat \theta_{RMLE}) \
 &= \frac{(\bar Y - \bar X)^2 }{\sigma^2\left(\frac 1 {n_1} +\frac 1{n_2}\right)}
 \end{aligned}$$
 
-\newpage
 
 And the LRT is:
 
@@ -171,8 +163,7 @@ $$\begin{aligned}T_{LR} &= -2 [\ell (\hat \theta_{RMLE}) - \ell(\hat \theta_{RML
 \end{aligned}
 $$
 
-\newpage
-b.
+### b.
 
 Let $n_1= n_2=5$. These tests reject $H_0$ at approximate level .05 if they are larger than 3.84. Find exact expressions for $P(T_W \geq 3.84), P(T_S \geq 3.84),$ and $P(T_{LR} \geq 3.84)$ using the fact that $t^2$ has an $F(1,n_1+n_2-2)$ under $H_0$.
 
@@ -187,7 +178,6 @@ P(T_{LR} \geq 3.84) &= P\left((5+5) \log \left(1+\frac{t^2}{(5+5-2)} \right) \ge
 &= 1-F_{8\exp(0.384)-8}(1,8)
 \end{aligned}$$
 
-\newpage
 ## 3.9
 
 Suppose that $Y_1,\dots, Y_n$ are independently distributed as Poisson random variables with means $\lambda_1, \dots, \lambda_n$, respectively. Thus, $P(Y_i=y) = f(y;\lambda_i) =\frac{\lambda_i^y e^{-\lambda_i}}{y!}I(y \in \mathbb N)$. Show that the score statistic for testing $H_0: \lambda_1 = \lambda_2 = \dots = \lambda_n=\lambda$ (i.e., that the $Y_i$ ’s all have the same distribution) is given by $T_S = \sum_{i=1}^n \frac{(Y_i-\bar Y)^2}{\bar Y}$.
@@ -214,7 +204,6 @@ T_S &= \mathbf {S(\boldsymbol{\hat \lambda}_{RMLE})^T I_T^{-1} (\boldsymbol {\ha
 &= \sum_{i=1}^n \frac {(Y_i-\bar Y)^2} {\bar Y}\\
 \end{aligned}$$
 
-\newpage
 ## 3.12
 
 Show that the $T_W$, $T_S$ and $T_{LR}$ statistics defined in Example 3.2 (p. 129) are asymptotically equivalent under $H_0$ by showing their differences converge to 0 in probability.
@@ -256,9 +245,11 @@ T_W - T_S &= \frac{n(\hat p- p_0)^2}{\hat p (1-\hat p)} - \frac{n(\hat p- p_0)^2
 \implies T_W - T_S &\overset P \to 0 \text{ by Slutsky's Theorem}
 \end{aligned}$$
 
-\newpage
 ## 3.16
-**Derive the score statistic $T_S$ in (3.21, p. 148)**
+
+Derive the score statistic $T_S$ in (3.21, p. 148).
+
+Solution:
 
 $$\begin{aligned}
 logit(p_{1+2(j-1)}) = \beta_j + \beta_{k+1} ~~&,~~logit(p_{2+2(j-1)}) = \beta_j\\

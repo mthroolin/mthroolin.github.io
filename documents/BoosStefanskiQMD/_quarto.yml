@@ -19,9 +19,13 @@ book:
 
 bibliography: references.bib
 
+filters:
+  - solutions-manual.lua   # problem boxes, Solution labels, (a)/(b) parts, end marks
+
 format:
   html:
     theme: cosmo
+    css: styles.css
     number-sections: false
     toc: false
     code-fold: true
@@ -36,6 +40,7 @@ format:
     linkcolor: black        # contents and cross-references in black
     urlcolor: blue
     citecolor: blue
+    include-in-header: manual-style.tex
     number-sections: false
     geometry:
       - margin=1in

@@ -1,5 +1,4 @@
 ---
-author: "Michael Throolin"
 title: "Chapter 8: Hypothesis Tests under Misspecification and Relaxed Assumptions"
 ---
 
@@ -32,7 +31,6 @@ $$\begin{aligned}
 & \overset d \to  \mathbf Z ^T[\mathbf{A_{11}- A_{12}A_{22}^{-1}A_{21}}]^{-1} \mathbf Z
 \end{aligned}$$
 
-\newpage
 
 ## 8.10
 
@@ -77,8 +75,6 @@ T_{GW} &= n(\hat \theta - \hat \theta_0)\hat V^{-1}(\hat \theta - \theta_0)\\
 
 The generalized score statistic is more attractive as we don't rely on $f$, which could be misspecified.
 
-
-\newpage
 
 ## Extra Problem 2
 
