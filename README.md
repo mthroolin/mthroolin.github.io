@@ -9,7 +9,7 @@ by GitHub Actions (`.github/workflows/jekyll.yml`) on every push to `master`.
 - `cv.md`: Curriculum Vitae
 - `documents.md`: Work Samples. Each sample opens in a popup viewer (`_includes/_viewer-modal.html`)
   and also has its own page in `documents/<name>.md`, which uses `_layouts/embed.html`
-  (PDFs are drawn with a self-hosted copy of PDF.js in `assets/js/vendor/pdfjs/`).
+  (PDFs open in a self-hosted copy of the PDF.js viewer in `assets/pdfjs/`; see its `VERSION.md`).
 
 To add a work sample: put the PDF (or HTML) in `documents/`, copy one of the
 `documents/<name>.md` pages and point its `pdf:` (or `html:`) at the file, then
