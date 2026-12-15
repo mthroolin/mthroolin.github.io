@@ -1,5 +1,9 @@
 name: Build and Deploy Jekyll Site
 
+# Every deploy re-renders the Boos & Stefanski Quarto book from
+# documents/BoosStefanskiQMD/ and publishes it at /documents/BoosStefanski/.
+# Edit the .qmd files and push; there is no need to render locally.
+
 on:
   push:
     branches: ["main", "gh-pages", "master"]
@@ -14,82 +18,92 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
+env:
+  QMD_DIR: documents/BoosStefanskiQMD
+  BOOK_OUT: documents/BoosStefanski
+
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
     steps:
-      # 1. Check out the repo (with fetch-depth 2 to detect changes)
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
 
-      # 2. Detect if BoosStefanskiQMD folder has changes
-      - name: Check for BoosStefanskiQMD changes
-        id: check_boosstefanski
-        run: |
-          if git diff --name-only HEAD~1 HEAD -- 'documents/BoosStefanskiQMD/' | grep -q .; then
-            echo "changed=true" >> $GITHUB_OUTPUT
-          else
-            echo "changed=false" >> $GITHUB_OUTPUT
-          fi
-
-      # 3. Install Quarto
+      # ---------- Boos & Stefanski book (Quarto + R) ----------
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      # 4. Install R (only if BoosStefanskiQMD changed)
       - name: Setup R
-        if: steps.check_boosstefanski.outputs.changed == 'true'
         uses: r-lib/actions/setup-r@v2
         with:
-          r-version: '4.4.1'
+          r-version: 'release'
+          use-public-rspm: true   # prebuilt Linux binaries: fast installs
 
-      # 5. Install R package dependencies (only if BoosStefanskiQMD changed)
-      - name: Install R packages
-        if: steps.check_boosstefanski.outputs.changed == 'true'
+      # Cache the R library so packages are not reinstalled on every push.
+      - name: Cache R packages
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.R_LIBS_USER }}
+          key: r-${{ runner.os }}-${{ hashFiles('documents/BoosStefanskiQMD/**/*.qmd') }}
+          restore-keys: r-${{ runner.os }}-
+
+      # Installs knitr/rmarkdown plus every package named in a library() or
+      # require() call (or pkg::fn) anywhere in the .qmd files, so adding a
+      # new package to a chapter needs no change here.
+      - name: Install R packages used by the book
         run: |
-          # Install system dependencies commonly needed by R packages
-          sudo apt-get update
-          sudo apt-get install -y libcurl4-openssl-dev libssl-dev libxml2-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev libpng-dev libtiff5-dev libjpeg-dev
-          # Check if renv.lock exists in the Quarto project and use it
-          if [ -f "documents/BoosStefanskiQMD/renv.lock" ]; then
-            Rscript -e 'install.packages("renv"); renv::restore(project = "documents/BoosStefanskiQMD")'
-          else
-            # Install common packages needed for Quarto rendering
-            Rscript -e 'install.packages(c("kableExtra", "numDeriv"), repos = "https://cloud.r-project.org")'
-          fi
+          Rscript - <<'EOF'
+          files <- list.files(Sys.getenv("QMD_DIR"), pattern = "\\.qmd$",
+                              recursive = TRUE, full.names = TRUE)
+          # keep only lines inside ```{r ...} chunks
+          code_lines <- function(f) {
+            x <- readLines(f, warn = FALSE)
+            open  <- grepl("^\\s*```+\\s*\\{r[ ,}]", x)
+            fence <- grepl("^\\s*```+\\s*$", x)
+            inside <- FALSE; keep <- logical(length(x))
+            for (i in seq_along(x)) {
+              if (!inside && open[i]) { inside <- TRUE; next }
+              if (inside && fence[i]) { inside <- FALSE; next }
+              keep[i] <- inside
+            }
+            x[keep]
+          }
+          txt <- unlist(lapply(files, code_lines))
+          txt <- sub("#.*$", "", txt)   # drop R comments
+          lib <-regmatches(txt, gregexpr("(library|require)\\(\\s*['\"]?[A-Za-z][A-Za-z0-9.]*", txt))
+          lib <- sub("^(library|require)\\(\\s*['\"]?", "", unlist(lib))
+          ns  <- regmatches(txt, gregexpr("\\b[A-Za-z][A-Za-z0-9.]*(?=::)", txt, perl = TRUE))
+          pkgs <- unique(c("knitr", "rmarkdown", lib, unlist(ns)))
+          base <- rownames(installed.packages(priority = "base"))
+          need <- setdiff(pkgs, c(base, rownames(installed.packages())))
+          cat("Packages found in .qmd files:", pkgs, "\n")
+          if (length(need)) install.packages(need)
+          missing <- setdiff(pkgs, rownames(installed.packages()))
+          if (length(missing)) stop("Could not install: ", paste(missing, collapse = ", "))
+          EOF
 
-      # 6. Render the Boos & Stefanski Quarto project to HTML (only if BoosStefanskiQMD changed)
-      - name: Render Boos and Stefanski QMD
-        if: steps.check_boosstefanski.outputs.changed == 'true'
+      - name: Render Boos and Stefanski book
         run: |
-          cd documents/BoosStefanskiQMD
-          quarto render --output-dir _output
-          cd ../..
-          # Copy rendered output to a directory Jekyll will include
-          # (Jekyll ignores dirs starting with underscore)
-          mkdir -p documents/BoosStefanski
-          cp -r documents/BoosStefanskiQMD/_output/* documents/BoosStefanski/
+          quarto render "$QMD_DIR" --to html --output-dir _output
+          rm -rf "$BOOK_OUT"
+          mkdir -p "$BOOK_OUT"
+          cp -r "$QMD_DIR/_output/." "$BOOK_OUT/"
 
-      # 7. Setup Ruby and install gems (for jekyll-scholar, etc.)
+      # ---------- Jekyll site ----------
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.2'
           bundler-cache: true
 
-      # 8. Configure GitHub Pages
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      # 9. Build the Jekyll site
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl ""
         env:
           JEKYLL_ENV: production
 
-      # 10. Upload the built site as a Pages artifact
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
