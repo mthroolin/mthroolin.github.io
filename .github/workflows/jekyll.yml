@@ -112,6 +112,19 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      - name: Make the CV PDF from the CV page
+        run: |
+          set -e
+          # print a copy of the page that loads its styles from this build, not the live site
+          sed 's#https\?://mthroolin.github.io#http://localhost:8000#g' _site/cv/index.html > _site/cv/print.html
+          (cd _site && python3 -m http.server 8000 >/dev/null 2>&1 &)
+          sleep 2
+          google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
+            --virtual-time-budget=10000 --print-to-pdf="$PWD/_site/documents/Throolin_CV.pdf" \
+            http://localhost:8000/cv/print.html
+          rm _site/cv/print.html
+          test -s _site/documents/Throolin_CV.pdf
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
