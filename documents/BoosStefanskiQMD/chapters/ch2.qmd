@@ -17,6 +17,8 @@ Derive the log likelihood $\ell_n(\mu,\sigma, \lambda | \mathbf{Y})$ of the obse
 
 Solution:
 
+$Y^{(\lambda)}$ is the Box–Cox transformation [@box1964analysis].
+
 $$ \begin{aligned}
 P\left(\frac{Y^{(\lambda)}-1} \lambda \leq \frac{y^{(\lambda)}-1} \lambda  \right) &= P\left(Y^{(\lambda)}\leq \frac{y^{(\lambda)}-1} \lambda \right)  & \text{for } \lambda \neq0\\
 &=  \Phi \left(\frac{\frac{y^{(\lambda)}-1} \lambda  - \mu}{\sigma} \right) \\
@@ -795,6 +797,8 @@ $$
 Use simulation to verify that the information matrix for Example 2.21 (p. 78) is correct when $\mu =1$ and $\sigma =1$. One approach is to generate samples of size $n=100$ (or larger) from a normal(1,1) distribution and exponentiate to get lognormal data. Then form the log likelihood and use a numerical derivative routine to find the second derivative matrix for each sample. Then average over 1000 replications and compare to the given information matrix.
 
 Solution:
+
+The log-likelihood function in the code below follows @hyde1999boxcox.
 
 ```{r}
 library(numDeriv)
