@@ -296,7 +296,7 @@ $$\hat{\sigma}_{MLE} = \frac{(n-r)y_{(r)}+ \sum_{i=1}^{r}y_{(i)}}{r}$$
 
 ## 2.16
 
-The standard Box-Cox regression model (Box and Cox 1964) assumes that after transformation of the observed $Y_i$ to $Y_i^{(\lambda)}$ we have the linear model $$ Y_i^{(\lambda)} = \mathbf{x_i^T \beta} + e_i,~~~~~ i =1,\dots,n $$ where $Y_i$ is assumed positive and the $\mathbf x_i$ are known constants, $i= 1, \dots, n$. In addition assume that $e_1,\dots,e_n$ are iid normal$(0, \sigma^2)$ errors. Recall that the Box-Cox transformation is defined in Problem 2.1 (p. 107) and is strictly increasing for all $\lambda$. Show that the likelihood is $$\mathcal L \left(\beta,\sigma,\lambda| \{Y_i, \mathbf x_i\}_{i=1}^n \right) = \left(\frac{1}{\sqrt{2\pi}\sigma}\right)^n \exp\left[-\sum_{i=1}^n \frac{ \left(Y_i^{(\lambda)} - \mathbf{x}_i^T\mathbf \beta \right)^2}{2 \sigma^2}  \right] \prod_{i=1}^n \left|\frac{\partial t^{(\lambda)}}{\partial t} \bigg\rvert_{t= Y_i} \right|$$
+The standard Box-Cox regression model (Box and Cox 1964) assumes that after transformation of the observed $Y_i$ to $Y_i^{(\lambda)}$ we have the linear model $$ Y_i^{(\lambda)} = \mathbf{x_i^T \beta} + e_i,~~~~~ i =1,\dots,n $$ where $Y_i$ is assumed positive and the $\mathbf x_i$ are known constants, $i= 1, \dots, n$. In addition assume that $e_1,\dots,e_n$ are iid normal$(0, \sigma^2)$ errors. Recall that the Box-Cox transformation is defined in Problem 2.1 (p. 107) and is strictly increasing for all $\lambda$. Show that the likelihood is $$\mathcal L \left(\beta,\sigma,\lambda| \{Y_i, \mathbf x_i\}_{i=1}^n \right) = \left(\sqrt{2\pi}\sigma\right)^n \exp\left[-\sum_{i=1}^n \frac{ \left(Y_i^{(\lambda)} - \mathbf{x}_i^T\mathbf \beta \right)^2}{2 \sigma^2}  \right] \prod_{i=1}^n \left|\frac{\partial t^{(\lambda)}}{\partial t} \bigg\rvert_{t= Y_i} \right|$$
 
 Solution:
 
@@ -467,7 +467,7 @@ $$
 
 ### d.
 
-Continuing part c), the REML approach is to transform to $\mathbf V = A^T \mathbf Y$, where the $N - p$ columns of $A$ are linearly independent and $A^T X =0$ so that $\mathbf V$ is $MN(0;A^T \Sigma A)$ A special choice of $A$ leads to the REML log likelihood $$-\frac{N-p}{2}\log(2\pi) -(N-p)\log \sigma - \frac{1}{2} \log |X^T X| - \frac{1}{2} \log |X^T Q(\boldsymbol{\theta} )^{-1}X|-\frac{1}{2} \log |Q(\boldsymbol{\theta})| - \frac{GSSE(\boldsymbol{\theta})}{2 \sigma^2}.$$ To connect with part b), let $Q(\boldsymbol{\theta})$ be the identity matrix and find the maximum likelihood estimator of $\sigma^2$.
+Continuing part c), the REML approach is to transform to $\mathbf V = A^T \mathbf Y$, where the $N - p$ columns of $A$ are linearly independent and $A^T X =0$ so that $\mathbf V$ is $MN(0;A^T \Sigma A)$ A special choice of $A$ leads to the REML log likelihood $$-\frac{N-p}{2}\log(2\pi) -(N-p)\log \sigma - \frac{1}{2} \log |X^T Q(\boldsymbol{\theta} )^{-1}X|-\frac{1}{2} \log |Q(\boldsymbol{\theta})| - \frac{GSSE(\boldsymbol{\theta})}{2 \sigma^2}.$$ To connect with part b), let $Q(\boldsymbol{\theta})$ be the identity matrix and find the maximum likelihood estimator of $\sigma^2$.
 
 Solution:
 
@@ -736,9 +736,7 @@ Ran out of time to finish problem. but just taking derivatives to find MLEs of c
 
 ## 2.35
 
-Derive the Fisher information matrix $\mathbf I(\boldsymbol \theta)$ for the reparameterized ZIP model:$$\begin{aligned} P(Y =0) &= \pi\\ P(Y=y) &= \left(\frac{1-\pi}{1-e^{-\lambda}}\right)\frac{\lambda^ye^{-\lambda}}{y!}, ~~ y=1,2,\dots \end{aligned}$$
-
-The (2,2) element of $\mathbf I(\boldsymbol \theta)$ is $$(1-\pi)\left(\frac{1}{\lambda(1-e^{-\lambda})} - \frac{e^{-\lambda}}{\left(1-e^{-\lambda}\right)^2}\right).$$
+Derive the Fisher information matrix $\mathbf I(\boldsymbol \theta)$ for the reparameterized ZIP model:$$\begin{aligned} P(Y =0) &= \pi\\ P(Y=y) &= \left(\frac{1-\pi}{1-e^{-\lambda}}\right)\frac{\lambda^ye^{-y}}{y!}, ~~ y=1,2,\dots \end{aligned}$$
 
 Solution:
 
