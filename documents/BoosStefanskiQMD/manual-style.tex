@@ -32,3 +32,22 @@
 
 % Contents: make each whole line (title, dots and page number) a link
 \AtBeginDocument{\hypersetup{linktoc=all}}
+
+% Equations wider than the text column are scaled down to fit instead of
+% running off the page; all others are set normally (and may break across pages).
+\usepackage{graphicx}
+\newsavebox{\manualeqbox}
+\newcommand{\fitalign}[1]{%
+  \sbox{\manualeqbox}{$\displaystyle\begin{aligned}#1\end{aligned}$}%
+  \ifdim\wd\manualeqbox>\linewidth
+    \[\resizebox{\linewidth}{!}{\usebox{\manualeqbox}}\]%
+  \else
+    \begin{align*}#1\end{align*}%
+  \fi}
+\newcommand{\fitdisplay}[1]{%
+  \sbox{\manualeqbox}{$\displaystyle #1$}%
+  \ifdim\wd\manualeqbox>\linewidth
+    \[\resizebox{\linewidth}{!}{\usebox{\manualeqbox}}\]%
+  \else
+    \[#1\]%
+  \fi}

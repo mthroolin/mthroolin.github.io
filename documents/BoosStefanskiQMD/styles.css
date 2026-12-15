@@ -56,7 +56,8 @@ h3 { font-size: 1.15rem; }
 .quarto-secondary-nav, .quarto-secondary-nav * { font-family: "Latin Modern Sans", "Helvetica Neue", Arial, sans-serif; }
 
 /* Wide equations scroll sideways instead of being cut off */
-mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+.katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding: .2em 0; }
+span.math .katex { font-size: 1.04em; }   /* KaTeX defaults to 1.21em; match the Latin Modern body text */
 
 @media (max-width: 767.98px) {
   body { font-size: 1.05rem; }
@@ -64,3 +65,4 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width:
   h2.problem, .problem > h2 { font-size: 1.3rem; }
   .problem-statement { padding: .5rem .75rem; }
 }
+.math-nowrap { white-space: nowrap; }
