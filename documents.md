@@ -36,10 +36,10 @@ Group project with Brenna Kelly, Haojia Li, Yidan Zhang and Julia Bohman, Decemb
 MS writing project, May 2023.
 
 [Estimation Methods for Incomplete Insurance Data]({{ '/documents/censored-estimation/' | relative_url }})  
-Group project with Noah Gblonyah and Seth Okyere, April 2022.
+Mathematical Statistics final project with Noah Gblonyah and Seth Okyere, April 2022.
 
 [Compound Poisson Applications in Actuarial Risk Modeling]({{ '/documents/compound-poisson/' | relative_url }})  
-Group project with Noah Gblonyah and Seth Okyere, December 2021.
+Mathematical Statistics final project with Noah Gblonyah and Seth Okyere, December 2021.
 
 ## Undergraduate Research (Brigham Young University–Hawaii)
 
