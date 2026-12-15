@@ -17,7 +17,7 @@ owner:
   email: michael.throolin@utah.edu #personal email
   twitter: #mthroolin
   linkedin: mthroolin
-  resume: /documents/Throolin_CV.pdf  # CV as a PDF, made from the CV page when the site builds
+  resume: /documents/cv-pdf/  # CV as a PDF, made from the CV page when the site builds
   github: mthroolin
   orcid: #orcid id
   researchgate: # Michael-Throolin #researchgate username 

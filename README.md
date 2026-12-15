@@ -7,7 +7,7 @@ by GitHub Actions (`.github/workflows/jekyll.yml`) on every push to `master`.
 
 - `index.md`: About
 - `cv.md`: Curriculum Vitae
-- `documents.md`: Work Samples. Each sample opens in a popup viewer (`_includes/_viewer-modal.html`)
+- `documents.md`: Work Samples. Each sample opens on its own page (`_layouts/embed.html`), with a link back to Work Samples.
   and also has its own page in `documents/<name>.md`, which uses `_layouts/embed.html`
   (PDFs open in a self-hosted copy of the PDF.js viewer in `assets/pdfjs/`; see its `VERSION.md`).
 
