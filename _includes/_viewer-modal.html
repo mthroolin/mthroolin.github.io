@@ -74,7 +74,7 @@
     var a = e.target.closest ? e.target.closest('a') : null;
     if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     var href = a.getAttribute('href') || '';
-    if (!pattern.test(href) || modal.contains(a)) return;
+    if (!pattern.test(href) || modal.contains(a) || a.hasAttribute('data-direct')) return;   // data-direct: open the page itself
     e.preventDefault();
     open(a);
   });

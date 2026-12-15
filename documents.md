@@ -36,7 +36,7 @@ bibliography: references.bib
 
 ## Projects at the University of Utah
 
-[Selected Solutions to Boos and Stefanski]({{ '/documents/boos-stefanski/' | relative_url }})  
+[Selected Solutions to Boos and Stefanski]({{ '/documents/boos-stefanski/' | relative_url }}){: data-direct=""}  
 My solutions, written for Advanced Statistical Inference, 2023–2024.
 
 [The Impact of Neurobehavior on Feeding Outcomes in Neonates with CHD]({{ '/documents/neonate-feeding/' | relative_url }})  
