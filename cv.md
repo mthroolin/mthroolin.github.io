@@ -13,11 +13,14 @@ I am studying towards a PhD in Population Health Sciences, with an emphasis in b
 **PhD Student Population Health Sciences, emphasis in Biostatistics**, 
 University of Utah
 
+- Advisor: Jincheng Shen. Committee member and TL1 mentor: Tom Greene.
 - Awarded a Mountain States ASCEND TL1 Predoctoral Fellowship (NIH CTSA).
 
 `2021 - 2023`
 **MS Statistics**, 
 Montana State University
+
+- Writing project: *An Introduction to Directed Acyclic Graphs and Markov Equivalence*, advised by Katharine Banner.
 
 `2015 - 2016`
 **BS Mathematics, Summa Cum Laude**, 
@@ -145,57 +148,14 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 
 ## Graduate Coursework
 
-<style>
-.table-wrapper {
-  overflow-y: scroll;
-  height: 300px;
-  width: 100%;
-}
-th {
-  position: -webkit-sticky;
-  position: sticky;
-  top: 0;
-  z-index: 2;
-  background-color: #DCDCDC;
-}
-  table th:first-of-type {
-    width: 40%;
-}
-table th:nth-of-type(2) {
-    width: 20%;
-}
-table th:nth-of-type(3) {
-    width: 40%;
-}
-tr:nth-child(even) {
-  background-color: #E8E8E8!important;
-}
-</style>
-
-<div class="table-wrapper" markdown="block">
-
-| **Course Title** | **Year** | **School/Organization** |
-|-----------------------|:-----------:|-----------------------:|
-| Clinical Trials | 2025  | University of Utah |
-| Causal Inference | 2025  | University of Utah |
-| Bayesian Analysis | 2025  | University of Utah |
-| Advanced Statistical Inference | 2023-2024  | University of Utah |
-| EHR Data Analysis | 2024  | University of Utah |
-| High Dimensional Data Analysis | 2024  | University of Utah |
-| Survival Data Analysis | 2024  | University of Utah |
-| Epidemiology Theory and Methods | 2024  | University of Utah |
-| Adv. Computing in R | 2024  | University of Utah |
-| Multilevel Models | 2023 | University of Utah |
-| Statistical Practice | 2023 | University of Utah |
-| Experimental Design | 2023  | Montana State University |
-| Advanced Mathematical Statistics | 2023  | Montana State University |
-| Statistical Consulting | 2022-2023  | Montana State University |
-| Mixed Effects Models | 2022  | Montana State University |
-| Time Series Analysis | 2022  | Montana State University |
-| Bayesian Data Analysis | 2022  | Montana State University |
-| Multivariate Analysis | 2022  | Montana State University |
-| Mathematical Statistics | 2021-2022  | Montana State University |
-| Linear Models/Regression Analysis | 2021-2022  | Montana State University |
-
+<div class="coursework" markdown="0">
+<p class="coursework-school"><strong>University of Utah</strong> <span>2023–2025</span></p>
+<ul>
+<li>Causal Inference</li><li>Clinical Trials</li><li>Bayesian Analysis</li><li>Advanced Statistical Inference</li><li>Survival Data Analysis</li><li>EHR Data Analysis</li><li>High Dimensional Data Analysis</li><li>Epidemiology Theory and Methods</li><li>Multilevel Models</li><li>Advanced Computing in R</li><li>Statistical Practice</li>
+</ul>
+<p class="coursework-school"><strong>Montana State University</strong> <span>2021–2023</span></p>
+<ul>
+<li>Advanced Mathematical Statistics</li><li>Mathematical Statistics</li><li>Linear Models and Regression Analysis</li><li>Mixed Effects Models</li><li>Bayesian Data Analysis</li><li>Multivariate Analysis</li><li>Time Series Analysis</li><li>Experimental Design</li><li>Statistical Consulting</li>
+</ul>
 </div>
 
