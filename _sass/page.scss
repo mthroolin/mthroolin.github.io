@@ -760,3 +760,51 @@ $button-size: 1.5rem;
 .table-wrapper {
   overflow-x: scroll;
 }
+
+/* ==========================================================================
+   Fixed header and side panel
+   The header (with its green and navy bands) stays at the top of the window,
+   and on screens wide enough for the side panel, the panel stays beside the
+   content while it scrolls. --header-h is measured in _includes/_scripts.html.
+   ========================================================================== */
+.navigation-wrapper {
+	position: -webkit-sticky;
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	background: $white;
+	box-shadow: 0 2em 0 0 $lowlightcolor;   /* the navy band under the green line */
+}
+#main {
+	border-top-width: 0;
+	margin-top: 2em;                          /* room for the navy band */
+}
+html {
+	scroll-padding-top: calc(var(--header-h, 8em) + .5em);   /* in-page links land below the header */
+}
+/* Phones: a slimmer header, since it now stays on screen */
+@media only screen and (max-width: 37.49em) {
+	.navigation-wrapper {
+		padding: .6em 0 .5em;
+		align-items: center;
+		box-shadow: 0 1em 0 0 $lowlightcolor;
+	}
+	.navigation-wrapper .site-name {
+		margin-bottom: 0;
+		white-space: nowrap;
+		@include font-rem(18);
+	}
+	.navigation-wrapper .top-navigation { margin-bottom: 0; }
+	#main { margin-top: 1em; }
+}
+@media #{$small} and (min-height: 36em) {
+	.article-author-side {
+		position: -webkit-sticky;
+		position: sticky;
+		top: calc(var(--header-h, 8em) + 2em);
+	}
+}
+@media print {
+	.navigation-wrapper { position: static; box-shadow: none; }
+	#main { margin-top: 0; }
+}
