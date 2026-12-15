@@ -11,7 +11,7 @@ Solution:
 **Condition 1: Identifiability $\theta_1 \neq \theta_2 \implies \exists y  ~s.t.~ F(y;\theta_1) \neq F(y;\theta_2)$.**
 
 $$\begin{aligned}
-F(y;\sigma) &= \int_{-\infty}^y\frac{2t}{\sigma^2}\exp\left(-\frac {t^2}{\sigma^2}\right) I(t>0,\sigma>0)dt & \substack{let~ u = \frac {t^2}{\sigma^2} \\du = \frac {2t}{\sigma^2}dt}\\
+F(y;\sigma) &= \int_{-\infty}^y\frac{2t}{\sigma^2}\exp\left(-\frac {t^2}{\sigma^2}\right) I(t>0,\sigma>0)dt & \begin{array}{l} let~ u = \frac {t^2}{\sigma^2} \\ du = \frac {2t}{\sigma^2}dt \end{array}\\
 &= \int_{0}^{y^2/\sigma^2} e^{-u} \,I(u,\sigma>0) du \\
 &= [-e^{y^2/\sigma^2}+e^0]  \,I(y,\sigma>0) \\
 &= [1-e^{y^2/\sigma^2}]I(y,\sigma>0) \\
@@ -67,7 +67,7 @@ $$\begin{aligned}
 
 $$\begin{aligned}
 E[\partial \log f(Y;\sigma)/\partial \sigma] &= E(- 2 \sigma^{-1} +2Y^2\sigma^{-3})\\
-&= - 2 \sigma^{-1} +2E(Y^2)\sigma^{-3} &\substack{X= Y^2 \implies E(Y^2)= E(X) = \sigma^2\\ X \sim Exponential(\sigma^2)}\\
+&= - 2 \sigma^{-1} +2E(Y^2)\sigma^{-3} &\begin{array}{l} X= Y^2 \implies E(Y^2)= E(X) = \sigma^2 \\ X \sim Exponential(\sigma^2) \end{array}\\
 &= - 2 \sigma^{-1} +2\sigma^{-1}\\
 &= 0
 \end{aligned}$$
@@ -76,7 +76,7 @@ $$\begin{aligned}
 I(\sigma) &= E([\partial \log f(Y;\theta)/\partial \theta]^2) \\
 &= E([- 2 \sigma^{-1} +2Y^2\sigma^{-3}]^2)\\
 &= E(4\sigma^{-2} -8Y^2\sigma^{-4} +4Y^4\sigma^{-6}) \\
-&= -4\sigma^{-2} +4E(Y^4)\sigma^{-6} & \substack{X= Y^2 \implies E(Y^4)= E(X^2) = Var(X) + [E(X)]^2\\ X \sim Exponential(\sigma^2) \implies E(X^4) = (\sigma^2)^2+(\sigma^2)^2=2\sigma^4}\\
+&= -4\sigma^{-2} +4E(Y^4)\sigma^{-6} & \begin{array}{l} X= Y^2 \implies E(Y^4)= E(X^2) = Var(X) + [E(X)]^2 \\ X \sim Exponential(\sigma^2) \implies E(X^4) = (\sigma^2)^2+(\sigma^2)^2=2\sigma^4 \end{array}\\
 &= -4\sigma^{-2} +4(2\sigma^{4})\sigma^{-6} \\
 &= -4\sigma^{-2} +8\sigma^{-2}\\
 &= 4\sigma^{-2} \\

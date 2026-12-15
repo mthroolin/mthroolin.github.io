@@ -45,6 +45,6 @@ format:
     include-in-header: manual-style.tex
     number-sections: false
     geometry:
-      - margin=1in
+      - margin=0.75in
 
 

@@ -94,8 +94,9 @@ local function part_label(h)
   return nil
 end
 
--- PDF only: a display that is a single aligned block becomes align*, which
--- (with \allowdisplaybreaks) can break across pages instead of leaving gaps.
+-- PDF only: every display goes through \fitalign / \fitdisplay (manual-style.tex).
+-- A single aligned block becomes align*, which (with \allowdisplaybreaks) can break
+-- across pages; any display wider than the page is scaled down to fit.
 local function breakable_math(blocks)
   local out = {}
   for _, b in ipairs(blocks) do
@@ -114,11 +115,15 @@ local function breakable_math(blocks)
       end
       local changed = false
       for _, il in ipairs(b.content) do
-        local body = il.t == 'Math' and il.mathtype == 'DisplayMath'
-          and il.text:match('^%s*\\begin{aligned}(.*)\\end{aligned}%s*$')
+        local is_display = il.t == 'Math' and il.mathtype == 'DisplayMath'
+        local body = is_display and il.text:match('^%s*\\begin{aligned}(.*)\\end{aligned}%s*$')
         if body and not body:match('\\begin{aligned}') then
           flush_run()
-          out[#out + 1] = latex('\\begin{align*}' .. body .. '\\end{align*}')
+          out[#out + 1] = latex('\\fitalign{' .. body .. '}')
+          changed = true
+        elseif is_display then
+          flush_run()
+          out[#out + 1] = latex('\\fitdisplay{' .. il.text .. '}')
           changed = true
         else
           run[#run + 1] = il

@@ -89,6 +89,9 @@ jobs:
         run: |
           set -e
           quarto render "$QMD_DIR" --output-dir _output   # HTML book + BoosStefanski.pdf
+          # Typeset the HTML book's math now (KaTeX) so pages don't wait for MathJax in the browser
+          npm install --no-save --silent --prefix "$RUNNER_TEMP/katex" katex@0.16
+          NODE_PATH="$RUNNER_TEMP/katex/node_modules" node "$QMD_DIR/prerender-math.js" "$QMD_DIR/_output"
           rm -rf "$BOOK_OUT"
           mkdir -p "$BOOK_OUT"
           cp -r "$QMD_DIR/_output/." "$BOOK_OUT/"
