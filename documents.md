@@ -24,19 +24,26 @@ Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sona
 
 ## Projects at the University of Utah
 
-[Selected Solutions to Boos and Stefanski]({{ '/documents/boos-stefanski/' | relative_url }})
+[Selected Solutions to Boos and Stefanski]({{ '/documents/boos-stefanski/' | relative_url }})  
+My solutions, written for Advanced Statistical Inference, 2023–2024.
 
-[The Impact of Neurobehavior on Feeding Outcomes in Neonates with CHD]({{ '/documents/neonate-feeding/' | relative_url }})
+[The Impact of Neurobehavior on Feeding Outcomes in Neonates with CHD]({{ '/documents/neonate-feeding/' | relative_url }})  
+Group project with Brenna Kelly, Haojia Li, Yidan Zhang and Julia Bohman, December 2023.
 
 ## Projects at Montana State University
 
-[An Introduction to Directed Acyclic Graphs and Markov Equivalence]({{ '/documents/dags-markov-equivalence/' | relative_url }})
+[An Introduction to Directed Acyclic Graphs and Markov Equivalence]({{ '/documents/dags-markov-equivalence/' | relative_url }})  
+MS writing project, May 2023.
 
-[Estimation Methods for Incomplete Insurance Data]({{ '/documents/censored-estimation/' | relative_url }})
+[Estimation Methods for Incomplete Insurance Data]({{ '/documents/censored-estimation/' | relative_url }})  
+Mathematical Statistics final project with Noah Gblonyah and Seth Okyere, April 2022.
 
-[Compound Poisson Applications in Actuarial Risk Modeling]({{ '/documents/compound-poisson/' | relative_url }})
+[Compound Poisson Applications in Actuarial Risk Modeling]({{ '/documents/compound-poisson/' | relative_url }})  
+Mathematical Statistics final project with Noah Gblonyah and Seth Okyere, December 2021.
 
-## Projects at Brigham Young University- Hawaii
-[Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions]({{ '/documents/irregular-dice/' | relative_url }})
+## Undergraduate Research (Brigham Young University–Hawaii)
+
+[Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions]({{ '/documents/irregular-dice/' | relative_url }})  
+Poster by Kainalu Barino and Michael Throolin (co-first authors), BYU–Hawaii Undergraduate Research Conference, May 2016.
 
 {% include _viewer-modal.html %}
