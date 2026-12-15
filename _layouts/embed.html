@@ -2,7 +2,18 @@
 <html class="no-js" lang="en">
 <head>
 {% include _head.html %}
+<script>
+  // ?embed=1 shows only the document (used by the popup on the Work Samples page)
+  if (/[?&]embed=1(&|$)/.test(location.search)) document.documentElement.className += ' bare';
+</script>
 <style>
+  html.bare .navigation-wrapper, html.bare .footer-wrap, html.bare .embed-back,
+  html.bare .embed-page h1, html.bare .embed-desc, html.bare .embed-btn.secondary { display: none; }
+  html.bare #main { border-top: 0; padding-top: .75em; }
+  html.bare #main article.embed-page { margin-bottom: .75em; }
+  html.bare .embed-actions { margin-bottom: .75em; }
+  html.bare .embed-actions:not(:has(.primary)) { display: none; }
+  html.bare .embed-frame { height: calc(100vh - 5.5em); min-height: 0; }
   #main article.embed-page {
     display: block; float: none; width: auto; max-width: 75em;
     margin: 0 auto 2em; padding: 0 1em;
