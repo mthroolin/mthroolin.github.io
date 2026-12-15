@@ -1,18 +1,66 @@
-/* Solutions-manual look for the HTML book (used with solutions-manual.lua) */
-h2.problem, .problem > h2 {
-  color: #1f4e79;
-  border-bottom: 1px solid #dbe3ec;
-  padding-bottom: .25rem;
-  margin-top: 2.5rem;
+/* HTML book styled to match the PDF (used with solutions-manual.lua).
+   Fonts: Latin Modern, the PDF's typeface, served from fonts/ (GUST Font License). */
+
+@font-face { font-family: "Latin Modern Roman"; src: url("fonts/lmroman10-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Latin Modern Roman"; src: url("fonts/lmroman10-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Latin Modern Roman"; src: url("fonts/lmroman10-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Latin Modern Roman"; src: url("fonts/lmroman10-bolditalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Latin Modern Sans"; src: url("fonts/lmsans10-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Latin Modern Sans"; src: url("fonts/lmsans10-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
+:root { --manual-accent: #1f4e79; }
+
+/* Body text: serif, black, like the PDF */
+body {
+  font-family: "Latin Modern Roman", "Computer Modern Serif", Georgia, serif;
+  font-size: 1.15rem;
+  color: #000;
 }
+main p, main li { line-height: 1.5; }
+
+/* Headings: bold sans-serif in the accent colour (KOMA-Script style) */
+h1, h2, h3, h4, .title, .quarto-title .title,
+#quarto-sidebar .sidebar-title, #quarto-sidebar .menu-text {
+  font-family: "Latin Modern Sans", "Helvetica Neue", Arial, sans-serif;
+}
+h1, h2, h3, h4, .title { font-weight: 700; }
+h1.title, .quarto-title .title { color: var(--manual-accent); font-size: 2.1rem; line-height: 1.2; }
+h2.problem, .problem > h2 {
+  color: var(--manual-accent);
+  font-size: 1.5rem;
+  border-bottom: 0;
+  margin-top: 2.2rem;
+  padding-bottom: 0;
+}
+h3 { font-size: 1.15rem; }
+
+/* Problem statement box: pale tint with a coloured left rule */
 .problem-statement {
-  background: #f3f6fa;
-  border-left: 4px solid #1f4e79;
-  border-radius: 0 4px 4px 0;
-  padding: .75rem 1rem;
-  margin: .5rem 0 1rem;
+  background: #f4f6f8;
+  border-left: 3px solid var(--manual-accent);
+  padding: .6rem 1rem;
+  margin: .4rem 0 .9rem;
 }
 .problem-statement > :last-child { margin-bottom: 0; }
-.solution-label, .part-label { color: #1f4e79; }
-.problem-statement + p, .problem-statement + div { margin-top: 0; }
-.qed { text-align: right; color: #1f4e79; margin: -.25rem 0 1rem; }
+
+/* Labels and end mark in black, as in the PDF */
+.solution-label, .part-label { color: #000; }
+.qed { text-align: right; color: #000; margin: -.25rem 0 1rem; }
+
+/* Sidebar: same sans-serif as the headings */
+#quarto-sidebar, #quarto-sidebar * { font-family: "Latin Modern Sans", "Helvetica Neue", Arial, sans-serif; }
+#quarto-sidebar .menu-text { font-size: .95rem; }
+#quarto-sidebar .sidebar-title { font-weight: 700; color: var(--manual-accent); }
+
+/* Top bar on small screens: same sans-serif */
+.quarto-secondary-nav, .quarto-secondary-nav * { font-family: "Latin Modern Sans", "Helvetica Neue", Arial, sans-serif; }
+
+/* Wide equations scroll sideways instead of being cut off */
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+
+@media (max-width: 767.98px) {
+  body { font-size: 1.05rem; }
+  h1.title, .quarto-title .title { font-size: 1.6rem; }
+  h2.problem, .problem > h2 { font-size: 1.3rem; }
+  .problem-statement { padding: .5rem .75rem; }
+}

@@ -22,7 +22,7 @@ and this filter turns it into:
 In the PDF it also puts the current problem in the running header.
 --]]
 
-local QED_HTML = '∎'
+local QED_HTML = '■'   -- same black square as the PDF
 
 local function trim(s) return (s:gsub('^%s+', ''):gsub('%s+$', '')) end
 
