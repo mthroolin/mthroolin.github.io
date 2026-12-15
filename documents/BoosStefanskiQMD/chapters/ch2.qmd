@@ -812,7 +812,7 @@ fisher_info = list()
 
 # Define log-likelihood function of box-cox transformation
 # Source: Scott Hyde master's thesis, Montana State University
-#https://math.montana.edu/grad_students/writing-projects/Pre-2000/99hyde.pdf
+# https://math.montana.edu/jobo/writing/documents/hyde.pdf
 
 log_likelihood <- function(params, y) {
   mu = params[1]
