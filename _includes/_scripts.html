@@ -1,3 +1,21 @@
 <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
 <script>window.jQuery || document.write('<script src="{{ site.github.url }}/assets/js/vendor/jquery-1.9.1.min.js"><\/script>')</script>
 <script src="{{ site.github.url }}/assets/js/scripts.min.js"></script>
+<script>
+  // Height of the fixed header (including the navy band), used to place the side
+  // panel and in-page link targets below it
+  (function () {
+    var nav = document.querySelector('.navigation-wrapper');
+    if (!nav) return;
+    var root = document.documentElement;
+    function set() {
+      var h = nav.offsetHeight;
+      var band = h ? parseFloat(getComputedStyle(document.getElementById('main') || nav).marginTop) || 0 : 0;
+      root.style.setProperty('--header-h', (h + band) + 'px');
+    }
+    set();
+    window.addEventListener('resize', set);
+    window.addEventListener('load', set);
+    if ('ResizeObserver' in window) new ResizeObserver(set).observe(nav);
+  })();
+</script>

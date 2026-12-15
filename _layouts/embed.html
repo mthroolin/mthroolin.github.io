@@ -9,7 +9,7 @@
 <style>
   html.bare .navigation-wrapper, html.bare .footer-wrap, html.bare .embed-back,
   html.bare .embed-page h1, html.bare .embed-desc, html.bare .embed-btn.secondary { display: none; }
-  html.bare #main { border-top: 0; padding-top: .75em; }
+  html.bare #main { border-top: 0; margin-top: 0; padding-top: .75em; }
   html.bare #main article.embed-page { margin-bottom: .75em; }
   html.bare .embed-bar { margin-bottom: .75em; }
   html.bare .embed-actions:not(:has(.primary)) { display: none; }
@@ -25,7 +25,7 @@
   /* Bar with the back link and buttons; stays at the top of the window while the
      document scrolls inside its own box below it */
   .embed-bar {
-    position: sticky; top: 0; z-index: 5; background: #fff;
+    position: sticky; top: var(--header-h, 0px); z-index: 5; background: #fff;
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
     gap: .5em 1em; padding: .6em 0; margin: 0 0 .4em; border-bottom: 1px solid #e3e3e3;
   }
