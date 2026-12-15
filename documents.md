@@ -36,7 +36,9 @@ Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sona
 
 [Compound Poisson Applications in Actuarial Risk Modeling]({{ '/documents/compound-poisson/' | relative_url }})
 
-## Projects at Brigham Young University- Hawaii
-[Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions]({{ '/documents/irregular-dice/' | relative_url }})
+## Undergraduate Research (Brigham Young University–Hawaii)
+
+[Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions]({{ '/documents/irregular-dice/' | relative_url }})  
+Poster by Kainalu Barino and Michael Throolin (co-first authors), BYU–Hawaii Undergraduate Research Conference, May 2016.
 
 {% include _viewer-modal.html %}
