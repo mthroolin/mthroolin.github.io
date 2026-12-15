@@ -149,9 +149,9 @@ a:hover {
 /* Graduate coursework: courses as small labels, grouped by school */
 .coursework .coursework-school { margin: 1em 0 .4em; }
 .coursework .coursework-school span { color: #666; font-size: .9em; margin-left: .4em; }
-.coursework ul { list-style: none; margin: 0 0 .5em; padding: 0; display: flex; flex-wrap: wrap; gap: .4em; }
-.coursework li {
+.resume .coursework ul, .coursework ul { list-style: none; margin: 0 0 .5em; padding: 0; display: flex; flex-wrap: wrap; gap: .4em; }
+.resume .coursework li, .coursework li {
   margin: 0; padding: .2em .65em; font-size: .9em; line-height: 1.4;
   background: #f1f3f5; border: 1px solid #dde1e5; border-radius: 999px;
 }
-@media print { .coursework li { background: none; } }
+@media print { .resume .coursework li, .coursework li { background: none; } }

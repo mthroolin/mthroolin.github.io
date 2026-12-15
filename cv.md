@@ -20,7 +20,7 @@ University of Utah
 **MS Statistics**, 
 Montana State University
 
-- Writing project: *An Introduction to Directed Acyclic Graphs and Markov Equivalence*, advised by Katharine Banner.
+- Writing project: [*An Introduction to Directed Acyclic Graphs and Markov Equivalence*](/documents/dags-markov-equivalence/), advised by Katharine Banner.
 
 `2015 - 2016`
 **BS Mathematics, Summa Cum Laude**, 
