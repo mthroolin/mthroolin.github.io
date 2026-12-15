@@ -1,8 +1,52 @@
-## Introduction
-This template utilizes Jekyll, an open source static website generator, as well as a theme based largely off of the Minimal Mistakes theme by Michael Rose. The purpose of this template is to provide you with a simple, well designed website that is optimized for hosting on Github pages. We aim to reduce the technological know-how and time that is usually required for maintaining a personal or professional website.
+# mthroolin.github.io
 
-#### Why Should I Use This?
-By using this template you will have a website that is well designed, easy to maintain, free to host and easy to update. While there are many options out there for personal and professional websites, most are dependant on the platform on which they were built, and cannot be easily migrated. This template, while built for Github Pages integration, provides flexibility should you choose to host it elsewhere.
+Personal website of Michael Throolin, built with Jekyll and deployed to GitHub Pages
+by GitHub Actions (`.github/workflows/jekyll.yml`) on every push to `master`.
 
-## [Getting Started Guide](https://ncsu-libraries.github.io/jekyll-academic-docs/)
-Complete documentation for getting started as well as advanced features of Jekyll Academic can be found at [https://ncsu-libraries.github.io/jekyll-academic-docs/](https://ncsu-libraries.github.io/jekyll-academic-docs/).
+## Pages
+
+- `index.md`: About
+- `cv.md`: Curriculum Vitae
+- `documents.md`: Work Samples. Each sample opens in a popup viewer (`_includes/_viewer-modal.html`)
+  and also has its own page in `documents/<name>.md`, which uses `_layouts/embed.html`
+  (PDFs are drawn with a self-hosted copy of PDF.js in `assets/js/vendor/pdfjs/`).
+
+To add a work sample: put the PDF (or HTML) in `documents/`, copy one of the
+`documents/<name>.md` pages and point its `pdf:` (or `html:`) at the file, then
+link `/documents/<name>/` from `documents.md`.
+
+## Selected Solutions to Boos and Stefanski
+
+The book's source is in `documents/BoosStefanskiQMD/` (Quarto + R). Do not render it
+locally: on every push, GitHub Actions renders the HTML book and the PDF into
+`documents/BoosStefanski/` (which is not committed) and publishes them at
+`/documents/boos-stefanski/`.
+
+Write each problem as
+
+```
+## 3.6
+
+Problem statement ...
+
+Solution:
+
+Worked solution ...
+
+### a.
+
+Part statement ...
+
+Solution:
+
+Part solution ...
+```
+
+`solutions-manual.lua` turns this into the solutions-manual layout (problem headings,
+shaded statement boxes, (a)/(b) labels, end marks). R packages used in the chapters'
+R chunks are installed automatically.
+
+## Credits
+
+The site theme is adapted from [Jekyll Academic](https://github.com/ncsu-libraries/jekyll-academic)
+(NC State University Libraries), itself based on Michael Rose's Minimal Mistakes; see `LICENSE`.
