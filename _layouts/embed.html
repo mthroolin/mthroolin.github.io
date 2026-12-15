@@ -11,20 +11,28 @@
   html.bare .embed-page h1, html.bare .embed-desc, html.bare .embed-btn.secondary { display: none; }
   html.bare #main { border-top: 0; padding-top: .75em; }
   html.bare #main article.embed-page { margin-bottom: .75em; }
-  html.bare .embed-actions { margin-bottom: .75em; }
+  html.bare .embed-bar { margin-bottom: .75em; }
   html.bare .embed-actions:not(:has(.primary)) { display: none; }
   html.bare .embed-frame { height: calc(100vh - 5.5em); min-height: 0; }
+  html.bare .embed-bar { position: static; padding: 0; border: 0; }
   #main article.embed-page {
     display: block; float: none; width: auto; max-width: 75em;
     margin: 0 auto 2em; padding: 0 1em;
   }
-  .embed-back { font-size: .9em; margin: 0 0 .5em; }
+  /* Bar with the back link and buttons; stays at the top of the window while the
+     document scrolls inside its own box below it */
+  .embed-bar {
+    position: sticky; top: 0; z-index: 5; background: #fff;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: .5em 1em; padding: .6em 0; margin: 0 0 .4em; border-bottom: 1px solid #e3e3e3;
+  }
+  .embed-back { font-size: .95em; margin: 0; }
   .embed-back a { text-decoration: none; }
   .embed-page h1 { margin-bottom: .3em; }
   .embed-desc { margin: 0 0 1em; }
-  .embed-actions { display: flex; flex-wrap: wrap; gap: .6em; margin: 0 0 1.2em; }
+  .embed-actions { display: flex; flex-wrap: wrap; gap: .6em; margin: 0; }
   .embed-btn {
-    display: inline-block; padding: .55em 1.1em; border-radius: 4px;
+    display: inline-block; padding: .45em 1em; border-radius: 4px;
     font-size: .95em; text-decoration: none !important; line-height: 1.2;
     border: 2px solid {{ site.lowlight-color }};
   }
@@ -32,7 +40,10 @@
   .embed-btn.secondary { background: #fff; color: {{ site.lowlight-color }} !important; }
   .embed-btn:hover { opacity: .85; }
   .embed-frame {
-    display: block; width: 100%; height: calc(100vh - 7em); min-height: 32em;
+    height: calc(100vh - var(--bar-h, 4em) - 1.5em);
+    height: calc(100dvh - var(--bar-h, 4em) - 1.5em);
+    min-height: 24em;
+    display: block; width: 100%;
     border: 1px solid #ccc; border-radius: 4px; background: #fff;
   }
   .pdf-viewer {
@@ -53,12 +64,10 @@
 
 <div id="main" role="main">
   <article class="page embed-page">
-    <p class="embed-back"><a href="{{ '/documents/' | relative_url }}">&larr; Back to Work Samples</a></p>
-    <h1>{{ page.title }}</h1>
-    {% if page.description %}<p class="embed-desc">{{ page.description }}</p>{% endif %}
-
     {% assign pdf_url = page.pdf | relative_url %}
     {% assign html_url = page.html | relative_url %}
+    <div class="embed-bar" id="embed-bar">
+    <p class="embed-back"><a href="{{ '/documents/' | relative_url }}">&larr; Back to Work Samples</a></p>
     <div class="embed-actions">
       {% if page.pdf %}<a class="embed-btn primary" href="{{ pdf_url }}" download>Download PDF</a>{% endif %}
       {% if page.html %}
@@ -67,6 +76,9 @@
         <a class="embed-btn secondary" href="{{ pdf_url }}" target="_blank" rel="noopener">Open in new tab</a>
       {% endif %}
     </div>
+    </div>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="embed-desc">{{ page.description }}</p>{% endif %}
 
     {% if page.html %}
       <iframe class="embed-frame" src="{{ html_url }}" title="{{ page.title }}" loading="lazy"></iframe>
@@ -88,6 +100,18 @@
 </div>
 
 {% include _scripts.html %}
+
+<script>
+  // Size an embedded page to fill the window below the sticky bar
+  (function () {
+    var bar = document.getElementById('embed-bar');
+    if (!bar) return;
+    function set() { document.documentElement.style.setProperty('--bar-h', bar.offsetHeight + 'px'); }
+    set();
+    if ('ResizeObserver' in window) new ResizeObserver(set).observe(bar);
+    else window.addEventListener('resize', set);
+  })();
+</script>
 
 {% if page.pdf and page.html == nil %}
 <script src="{{ '/assets/js/vendor/pdfjs/pdf.min.js' | relative_url }}"></script>
