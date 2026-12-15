@@ -36,7 +36,7 @@ bibliography: references.bib
 
 ## Projects at the University of Utah
 
-[Selected Solutions to Boos and Stefanski]({{ '/documents/boos-stefanski/' | relative_url }}){: data-direct=""}  
+[Selected Solutions to Boos and Stefanski]({{ '/documents/boos-stefanski/' | relative_url }})  
 My solutions, written for Advanced Statistical Inference, 2023–2024.
 
 [The Impact of Neurobehavior on Feeding Outcomes in Neonates with CHD]({{ '/documents/neonate-feeding/' | relative_url }})  
@@ -53,4 +53,3 @@ MS writing project, May 2023.
 [Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions]({{ '/documents/irregular-dice/' | relative_url }})  
 Poster by Kainalu Barino and Michael Throolin (co-first authors), BYU–Hawaii Undergraduate Research Conference, May 2016.
 
-{% include _viewer-modal.html %}
