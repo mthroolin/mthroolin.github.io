@@ -8,7 +8,7 @@ geometry:
       - bottom=0.5in
 ---
 
-## 1.12.
+## 1.12
 
 Suppose that $Y_1, \cdots, Y_n$ are iid $Poisson(\lambda)$ and that $\hat{\lambda} = \bar{Y}$. Define $\sigma^2_{\hat{\lambda}} = var(\hat{\lambda})$. Consider the following two estimators of $\sigma^2_{\hat{\lambda}}$ : $$\hat{\sigma}^2_{\hat{\lambda}} = \frac{\hat{\lambda}}{n}~~,~~\tilde{\sigma}^2_{\hat{\lambda}} = \frac{s^2}{n}$$
 
@@ -245,7 +245,7 @@ $$
 
 \newpage
 
-### 1.17. 
+## 1.17
 
 To check on the asymptotic variance expression in (1.20, p. 18), generate 1000 samples of size $n=20$ from the exponential density $(1/2)exp(-y/2)$ that has mean $\mu=2$ and variance=4 so that in terms of the model $\sigma^2=1$. For each sample, calculate $\hat{\mu}_{MLE}$ in (1.16, p. 17). Then compute (1.20, p. 18) for this exponential density and compare it to $n=20$ times the sample variance of the 1000 values of $\hat{\mu}_{MLE}$. Repeat for $n=50$.
 

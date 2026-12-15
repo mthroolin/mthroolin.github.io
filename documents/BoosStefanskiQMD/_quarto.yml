@@ -30,6 +30,12 @@ format:
   pdf:
     documentclass: scrreprt
     toc: true
+    toc-depth: 2            # chapters and problems; parts (a, b, ...) stay out of the contents
+    toc-title: "Contents"
+    colorlinks: true
+    linkcolor: black        # contents and cross-references in black
+    urlcolor: blue
+    citecolor: blue
     number-sections: false
     geometry:
       - margin=1in
