@@ -100,7 +100,8 @@ $$
 \implies  \sigma_{RMLE} ^2 
 &= \frac{\sum_{i=1}^{n_1} (Y_i- \mu)^2 + \sum_{i=1}^{n_2} (X_i- \mu)^2 }{n_1+n_2}\\
 &= \frac{\sum_{i=1}^{n_1} (Y_i-\bar Y + \bar Y- \mu)^2 + \sum_{i=1}^{n_2} (X_i- \bar X + \bar X- \mu)^2 }{n_1+n_2}\\
-&= \frac{\sum_{i=1}^{n_1} (Y_i-\bar Y)^2 + 2(Y_i-\bar Y)(\bar Y- \mu) +(\bar Y- \mu)^2 + \sum_{i=1}^{n_2} (X_i-\bar X)^2 + 2(X_i-\bar X)(\bar X- \mu) +(\bar X- \mu)^2  }{n_1+n_2}\\
+&= \frac{1}{n_1+n_2}\Big[\sum_{i=1}^{n_1} (Y_i-\bar Y)^2 + 2(Y_i-\bar Y)(\bar Y- \mu) +(\bar Y- \mu)^2 \\
+&\qquad + \sum_{i=1}^{n_2} (X_i-\bar X)^2 + 2(X_i-\bar X)(\bar X- \mu) +(\bar X- \mu)^2 \Big]\\
 &= \frac{\sum_{i=1}^{n_1} (Y_i-\bar Y)^2  +(\bar Y- \mu)^2 + \sum_{i=1}^{n_2} (X_i-\bar X)^2 +(\bar X- \mu)^2  }{n_1+n_2}\\
 &= \frac{\sum_{i=1}^{n_1} (Y_i-\bar Y)^2 + \sum_{i=1}^{n_2} (X_i-\bar X)^2 +n_1(\bar Y- \mu)^2+n_2(\bar X- \mu)^2  }{n_1+n_2}\\
 &= \sigma^2_{MLE}+\frac{n_1(\bar Y- \mu)^2+n_2(\bar X- \mu)^2  }{n_1+n_2}
@@ -413,7 +414,8 @@ T_{LR} &= -2 (\ell (\hat \theta_{RMLE})-\ell (\hat \theta_{MLE})) \\
 \end{aligned}$$
 $$\begin{aligned}
 &=\begin{cases} 0, & \bar Y_1 \leq \bar Y_2\\
-\sum_{i=1}^{n_1} y_{i1}^2-  2n_1\bar Y_1 \frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2}+n_1\left(\frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2}\right)^2+\sum_{j=1}^{n_2} y_{j2}^2-2n_2 \bar Y_2 \frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2} + n_2 \left(\frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2}\right)^2\\
+\sum_{i=1}^{n_1} y_{i1}^2-  2n_1\bar Y_1 \frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2}+n_1\left(\frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2}\right)^2\\
+~~~~~~~~~~~~~~+\sum_{j=1}^{n_2} y_{j2}^2-2n_2 \bar Y_2 \frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2} + n_2 \left(\frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2}\right)^2\\
 ~~~~~~~~~~~~~~-\sum_{i=1}^{n_1} y_{i1}^2 + 2 n_1 \bar Y_1^2 - n_1\bar Y_1^2-\sum_{j=1}^{n_2} y_{j2}^2+2n_2\bar Y_2^2 -n_2\bar Y_2^2 , &\bar Y_1 > \bar Y_2 \end{cases} \\
 &=\begin{cases} 0, & \bar Y_1 \leq \bar Y_2\\
 -  2\frac{(n_1 \bar Y_1 +n_2 \bar Y _2)^2}{n_1+n_2}+(n_1+n_2)\left(\frac{n_1 \bar Y_1 +n_2 \bar Y _2}{n_1+n_2}\right)^2+  n_1 \bar Y_1^2 +n_2\bar Y_2^2 , &\bar Y_1 > \bar Y_2 \end{cases} \\

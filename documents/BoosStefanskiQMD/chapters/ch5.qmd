@@ -323,7 +323,8 @@ Looking carefully at the first component of the right hand side,
 $$ \begin{aligned}
 (\hat \theta_1  - \theta_1 , \hat \theta_2 - \theta_2) g'(\theta_1,\theta_2) &=
 (\hat \theta_1 - \theta_1)g_1'(\boldsymbol \theta) +(\hat \theta_2 - \theta_2)g_2'(\boldsymbol \theta) \\
-by~ Theorem~5.27&= \left(\frac 1 m \sum_{i=1}^m h_1(X_i) +R_{m1} \right)g_1'(\boldsymbol \theta) +\left(\frac 1 n \sum_{i=1}^n h_2(Y_i) +R_{n2} \right)g_2'(\boldsymbol \theta),~~where~ \begin{array}{l} \sqrt n R_{n2} \overset p \to 0 \\ \sqrt m R_{m1} \overset p \to 0 \end{array} \\
+by~ Theorem~5.27&= \left(\frac 1 m \sum_{i=1}^m h_1(X_i) +R_{m1} \right)g_1'(\boldsymbol \theta) +\left(\frac 1 n \sum_{i=1}^n h_2(Y_i) +R_{n2} \right)g_2'(\boldsymbol \theta) \\
+&\qquad \text{where } \sqrt n R_{n2} \overset p \to 0 \text{ and } \sqrt m R_{m1} \overset p \to 0 \\
 &= \frac 1 m \sum_{i=1}^m h_1(X_i)  g_1'(\boldsymbol \theta) +\frac 1 n \sum_{i=1}^n h_2(Y_i)  g_2'(\boldsymbol \theta)+R_{m1}g_1'(\boldsymbol \theta)+R_{n2}g_2'(\boldsymbol \theta)
 \end{aligned}
 $$
@@ -346,7 +347,8 @@ This implies  $\sqrt {\max(m,n)} (\hat \theta_1 - \theta_1) \to 0$ and $\sqrt {\
 
 Accordingly, $\max(m,n) (\hat \theta_1 - \theta_1)^2 \to 0$, $\max(m,n) (\hat \theta_2 - \theta_2)^2 \to 0$, and $\max(m,n) (\hat \theta_1 - \theta_1)(\hat \theta_2 - \theta_2)  \to 0$.
 
-Thus, $$\frac{\max(m,n)}{2}\left((\hat \theta_1  - \theta_1)^2g_{11}^{(2)}(\boldsymbol \theta^*) +(\hat \theta_1  - \theta_1)(\hat \theta_2  - \theta_2)g_{21}^{(2)}(\boldsymbol \theta^*) + (\hat \theta_1  - \theta_1)(\hat \theta_2  - \theta_2)g_{12}^{(2)}(\boldsymbol \theta^*) +(\hat \theta_2  - \theta_2)^2g_{22}^{(2)}(\boldsymbol \theta^*)\right) \overset p \to 0$$
+Thus, $$\begin{aligned}\frac{\max(m,n)}{2}\Big( &(\hat \theta_1  - \theta_1)^2g_{11}^{(2)}(\boldsymbol \theta^*) +(\hat \theta_1  - \theta_1)(\hat \theta_2  - \theta_2)g_{21}^{(2)}(\boldsymbol \theta^*) \\
+&+ (\hat \theta_1  - \theta_1)(\hat \theta_2  - \theta_2)g_{12}^{(2)}(\boldsymbol \theta^*) +(\hat \theta_2  - \theta_2)^2g_{22}^{(2)}(\boldsymbol \theta^*)\Big) \overset p \to 0\end{aligned}$$
 
 I have shown $$g(\hat \theta_1, \hat \theta_2) - g(\theta_1, \theta_2) = \frac 1 m \sum_{i=1}^m h_1(X_i)  g_1'(\boldsymbol \theta) +\frac 1 n \sum_{i=1}^n h_2(Y_i)  g_2'(\boldsymbol \theta) + R_{mn},$$ where $\sqrt{max(m,n)} R_{mn} \overset p \to 0$.
 

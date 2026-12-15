@@ -189,7 +189,8 @@ $$\begin{aligned}
 \begin{bmatrix} \mathbf B & 0 \\ 0 & 0 \end{bmatrix}
 \left\{\begin{bmatrix} \mathbf A^{-1} & 0\\  g'(\boldsymbol \theta)\mathbf A^{-1}& 1\end{bmatrix}\right\}^T \\
 &= \begin{bmatrix} \mathbf {A^{-1}BA^{-1}}^T & \mathbf {A^{-1}BA^{-1}}^T g'(\boldsymbol \theta)^T \\
-g'(\boldsymbol \theta)\mathbf {A^{-1}BA^{-1}}^T  & g'(\boldsymbol \theta) \mathbf {A^{-1}BA^{-1}}^T g'(\boldsymbol \theta)^T\end{bmatrix} ~~~~\text{using Microsoft Mathematics for matrix multiplication}
+g'(\boldsymbol \theta)\mathbf {A^{-1}BA^{-1}}^T  & g'(\boldsymbol \theta) \mathbf {A^{-1}BA^{-1}}^T g'(\boldsymbol \theta)^T\end{bmatrix} \\
+&\qquad \text{(using Microsoft Mathematics for matrix multiplication)}
 \end{aligned}$$
 
 The $g'(\hat {\boldsymbol \theta})$ is $AN \left( \boldsymbol \theta_0, \frac{g'(\boldsymbol \theta)\mathbf V g'(\boldsymbol \theta)^T } n \right)$, where $\mathbf V = \mathbf {A^{-1}BA^{-1}}^T$
