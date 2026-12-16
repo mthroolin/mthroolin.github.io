@@ -85,7 +85,7 @@ Jacobson BT, DeWit-Dibbert J, Zanca L, Sonar S, Hardy C, **Throolin M**, Brewste
 `2024`
 Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sonar S, Zanca L, Schwarz ER, Bimczok D. Innovative Methodology for Antimicrobial Susceptibility Determination in Mycoplasma Biofilms. *Microorganisms* 2024; 12(12):2650. doi: [10.3390/microorganisms12122650](https://doi.org/10.3390/microorganisms12122650)
 
-## Presentations
+## Abstracts
 
 `2025`
 Hartsell SE, Wei G, Singh R, **Throolin M**, Nevers MR, Akramimoghadam F, Derington CG, Sarwal A, Boucher RE, Shen J, Drakos S, Greene T, Beddhu S. Kidney failure risk modifies comparative effectiveness of SGLT2 inhibitors and GLP-1 receptor agonists on cardiovascular-kidney-metabolic (CKM) events. Abstract, ASN Kidney Week 2025, Houston, TX, November 2025. doi: [10.1681/ASN.2025gvpshbjk](https://doi.org/10.1681/ASN.2025gvpshbjk)
