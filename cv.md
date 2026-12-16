@@ -30,7 +30,28 @@ Brigham Young University- Hawaii
 **AA General Studies**, 
 Shoreline Community College
 
-## Employment History
+## Fellowships and Awards
+
+`2025-Present`
+**Mountain States ASCEND TL1 Predoctoral Fellowship (NIH CTSA)**, University of Utah
+
+`2022`
+**Math/Science Scholarships**, Montana State University
+
+`2016`
+**Math Department Scholarship**, Brigham Young University- Hawaii
+
+`2015,2016`
+**Merit Scholarships**, Brigham Young University- Hawaii
+
+`2015`
+**Recruitment Scholarship**, Brigham Young University- Hawaii
+
+`2014`
+**Dean's List**, University of Washington
+
+## Research Experience
+
 
 `2023-Present`
 **Research Assistant**, University of Utah
@@ -39,28 +60,11 @@ Shoreline Community College
 - Studies of diabetes care in veterans: comparative effectiveness of SGLT2 inhibitors and GLP-1 receptor agonists on kidney and cardiovascular outcomes, kidney failure risk, treatment discontinuation, and automatic e-consults for rural patients.
 - Secondary analysis of the RED-AF shared decision-making trial in atrial fibrillation.
 
-`2021-2023`
-**Graduate Teaching Assistant**, Montana State University 
+`2023-2026`
+**Statistical Collaborator**, Bimczok Lab, Montana State University
 
-- Course Assistant for Methods of Data Analysis II (STAT 412/512). Topics included: experimental design, multi-factor ANOVA, repeated measures, logistic regression, Poisson log-linear regression, and introductions to multivariate and time series analyses.
-- Co-instructor for an introductory course in statistics (STAT 216). Topics included: Traditional and resistant estimators of location and spread, fundamentals of inference using randomization and classical methods, confidence intervals, and tests of hypotheses.
-
-`Summer 2022`
-**Instructor**, Johns Hopkins Center for Talented Youth (Seasonal) 
-
-- Developed curriculum and instructed a summer course entitled "Paradoxes and Infinities" to a group of middle school and high school students. Topics included set theory, topology, computer theory, game theory, calculus, moral paradoxes, vagueness paradoxes, self referential paradoxes, and several mathematical paradoxes proposed by Zeno, Cantor, and Russell.
-
-`Summers 2016,2017`
-**Teaching Assistant**, Johns Hopkins Center for Talented Youth (Seasonal) 
-
-- Assistant for a summer course taught to middle school students entitled "Inductive and Deductive Reasoning". Topics included: sequences, inductive and deductive reasoning, proofs, beginning group theory, combinatorics, and an introduction to cryptology.
-
-`2015-2016`
-**Math Tutor/Grader**, Brigham Young University- Hawaii 
-
-- Substitute for calculus lectures.
-- Typeset tutor qualification exams using LaTeX
-- Besides math, tutored Java, C++, and Algorithms
+- Sole statistician on two of three resulting papers (Jacobson et al. 2024, *Microorganisms*; Sonar et al. 2026, *Frontiers in Veterinary Science*) and one of the statisticians on the third (Jacobson et al. 2025, *Veterinary Research*).
+- Worked with the lead author on the experimental design of the *Mycoplasma* biofilm antimicrobial susceptibility study; led the data analysis for the lamb infection studies.
 
 ## Publications {#publications}
 
@@ -82,7 +86,7 @@ Jacobson BT, DeWit-Dibbert J, Zanca L, Sonar S, Hardy C, **Throolin M**, Brewste
 `2024`
 Jacobson BT, DeWit-Dibbert J, Selong ET, Quirk M, **Throolin M**, Corona C, Sonar S, Zanca L, Schwarz ER, Bimczok D. Innovative Methodology for Antimicrobial Susceptibility Determination in Mycoplasma Biofilms. *Microorganisms* 2024; 12(12):2650. doi: [10.3390/microorganisms12122650](https://doi.org/10.3390/microorganisms12122650)
 
-## Abstracts
+## Presentations
 
 `2025`
 Hartsell SE, Wei G, Singh R, **Throolin M**, Nevers MR, Akramimoghadam F, Derington CG, Sarwal A, Boucher RE, Shen J, Drakos S, Greene T, Beddhu S. Kidney failure risk modifies comparative effectiveness of SGLT2 inhibitors and GLP-1 receptor agonists on cardiovascular-kidney-metabolic (CKM) events. Abstract, ASN Kidney Week 2025, Houston, TX, November 2025. doi: [10.1681/ASN.2025gvpshbjk](https://doi.org/10.1681/ASN.2025gvpshbjk)
@@ -111,7 +115,32 @@ Jacobson BT, DeWit J, Zanca L, Adams N, Jones K, **Throolin M**, Hardy C, Jones 
 `2016`
 Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions](/documents/irregular-dice/). Poster, BYU–Hawaii Undergraduate Research Conference, May 2016.
 
-## Volunteer Experience
+## Teaching Experience
+
+`2021-2023`
+**Graduate Teaching Assistant**, Montana State University 
+
+- Course Assistant for Methods of Data Analysis II (STAT 412/512). Topics included: experimental design, multi-factor ANOVA, repeated measures, logistic regression, Poisson log-linear regression, and introductions to multivariate and time series analyses.
+- Co-instructor for an introductory course in statistics (STAT 216). Topics included: Traditional and resistant estimators of location and spread, fundamentals of inference using randomization and classical methods, confidence intervals, and tests of hypotheses.
+
+`Summer 2022`
+**Instructor**, Johns Hopkins Center for Talented Youth (Seasonal) 
+
+- Developed curriculum and instructed a summer course entitled "Paradoxes and Infinities" to a group of middle school and high school students. Topics included set theory, topology, computer theory, game theory, calculus, moral paradoxes, vagueness paradoxes, self referential paradoxes, and several mathematical paradoxes proposed by Zeno, Cantor, and Russell.
+
+`Summers 2016,2017`
+**Teaching Assistant**, Johns Hopkins Center for Talented Youth (Seasonal) 
+
+- Assistant for a summer course taught to middle school students entitled "Inductive and Deductive Reasoning". Topics included: sequences, inductive and deductive reasoning, proofs, beginning group theory, combinatorics, and an introduction to cryptology.
+
+`2015-2016`
+**Math Tutor/Grader**, Brigham Young University- Hawaii 
+
+- Substitute for calculus lectures.
+- Typeset tutor qualification exams using LaTeX
+- Besides math, tutored Java, C++, and Algorithms
+
+## Service and Outreach
 
 `2017-2019`
 **Missionary-Portugal**, The Church of Jesus Christ of Latter-day Saints
@@ -127,25 +156,6 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 - Organized a math club for a homeschool group.
 - Created activities for club members in combinatorics, probability, algebra, number theory, game theory, and topology.
 
-## Awards
-`2025-Present`
-**Mountain States ASCEND TL1 Predoctoral Fellowship (NIH CTSA)**, University of Utah
-
-`2022`
-**Math/Science Scholarships**, Montana State University
-
-`2016`
-**Math Department Scholarship**, Brigham Young University- Hawaii
-
-`2015,2016`
-**Merit Scholarships**, Brigham Young University- Hawaii
-
-`2015`
-**Recruitment Scholarship**, Brigham Young University- Hawaii
-
-`2014`
-**Dean's List**, University of Washington
-
 ## Graduate Coursework
 
 <div class="coursework" markdown="0">
@@ -158,4 +168,3 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 <li>Advanced Mathematical Statistics</li><li>Mathematical Statistics</li><li>Linear Models and Regression Analysis</li><li>Mixed Effects Models</li><li>Bayesian Data Analysis</li><li>Multivariate Analysis</li><li>Time Series Analysis</li><li>Experimental Design</li><li>Statistical Consulting</li>
 </ul>
 </div>
-
