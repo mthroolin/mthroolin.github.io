@@ -56,9 +56,8 @@ Shoreline Community College
 `2023-Present`
 **Research Assistant**, University of Utah
 
-- Statistical programmer and methodology advisor, working alongside other statisticians in the Department of Population Health Sciences.
-- Studies of diabetes care in veterans: comparative effectiveness of SGLT2 inhibitors and GLP-1 receptor agonists on kidney and cardiovascular outcomes, kidney failure risk, treatment discontinuation, and automatic e-consults for rural patients.
-- Secondary analysis of the RED-AF shared decision-making trial in atrial fibrillation.
+- 2024–present: statistical consultant to the Cardio Renal Metabolism Center (Beddhu team). Studies of diabetes care in veterans: comparative effectiveness of SGLT2 inhibitors and GLP-1 receptor agonists on kidney and cardiovascular outcomes, kidney failure risk, treatment discontinuation, and automatic e-consults for rural patients.
+- 2023–2024: statistical programmer and methodology advisor supporting statisticians in the Department of Population Health Sciences, including a secondary analysis of the RED-AF shared decision-making trial in atrial fibrillation.
 
 `2023-2026`
 **Statistical Collaborator**, Bimczok Lab, Montana State University
