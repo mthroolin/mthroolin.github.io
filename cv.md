@@ -62,8 +62,9 @@ Shoreline Community College
 `2022-2026`
 **Statistical Collaborator (volunteer)**, Bimczok Lab, Montana State University
 
-- Began as course projects with the lead author in Experimental Design and Mixed Effects Models at Montana State, which led to two papers (Jacobson et al. 2024, *Microorganisms*; Jacobson et al. 2025, *Veterinary Research*). Shared the statistical work with a second statistician, and helped design the *Mycoplasma* biofilm antimicrobial susceptibility study.
-- Later, sole statistician for a lamb treatment study (Sonar et al. 2026, *Frontiers in Veterinary Science*).
+- Began as course projects with the lead author (Jacobson) in Experimental Design and Mixed Effects Models at Montana State.
+- Biofilm study (Jacobson et al. 2024, *Microorganisms*): shared the design and statistical work for the *Mycoplasma* biofilm antimicrobial susceptibility study with Jacobson.
+- Lamb infection trial: shared the statistical work on the infection-route outcomes equally with Jacobson and Hardy (Jacobson et al. 2025, *Veterinary Research*). Later, primary statistician for a second analysis of the same trial, on treatment effects (Sonar et al. 2026, *Frontiers in Veterinary Science*).
 
 ## Publications {#publications}
 
@@ -121,8 +122,8 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 `2021-2023`
 **Graduate Teaching Assistant**, Montana State University 
 
-- Course Assistant for Methods of Data Analysis II (STAT 412/512). Topics included: experimental design, multi-factor ANOVA, repeated measures, logistic regression, Poisson log-linear regression, and introductions to multivariate and time series analyses.
-- Co-instructor for an introductory course in statistics (STAT 216). Topics included: Traditional and resistant estimators of location and spread, fundamentals of inference using randomization and classical methods, confidence intervals, and tests of hypotheses.
+- Methods of Data Analysis II (STAT 412/512): helped design the curriculum and graded assignments. Topics included experimental design, multi-factor ANOVA, repeated measures, logistic and Poisson regression, and introductions to multivariate and time series analysis.
+- Introduction to Statistics (STAT 216): co-instructor for one semester and teaching assistant for a second. In both, lectured and wrote and graded exams and homework. Topics included estimators of location and spread, inference by randomization and classical methods, confidence intervals and hypothesis tests.
 
 `Summer 2022`
 **Instructor**, Johns Hopkins Center for Talented Youth (Seasonal) 
@@ -132,7 +133,7 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 `Summers 2016,2017`
 **Teaching Assistant**, Johns Hopkins Center for Talented Youth (Seasonal) 
 
-- Assistant for a summer course taught to middle school students entitled "Inductive and Deductive Reasoning". Topics included: sequences, inductive and deductive reasoning, proofs, beginning group theory, combinatorics, and an introduction to cryptology.
+- Assisted the instructor of "Inductive and Deductive Reasoning," a summer course for middle school students: tutored and supervised students, helped write student evaluations (the program gives no grades), and presented "Mathematician of the Day" segments. Topics included sequences, proofs, beginning group theory, combinatorics and an introduction to cryptology.
 
 `2015-2016`
 **Math Tutor/Grader**, Brigham Young University- Hawaii 
@@ -154,8 +155,7 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 `2016-2017`
 **Math Club Coach**, Bellingham Family Partnership
 
-- Organized a math club for a homeschool group.
-- Created activities for club members in combinatorics, probability, algebra, number theory, game theory, and topology.
+- Co-organized a math club for a homeschool group with my sister, and helped run activities in combinatorics, probability, algebra, number theory, game theory and topology.
 
 ## Graduate Coursework
 
