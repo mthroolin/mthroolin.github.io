@@ -155,8 +155,7 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 `2016-2017`
 **Math Club Coach**, Bellingham Family Partnership
 
-- Organized a math club for a homeschool group.
-- Created activities for club members in combinatorics, probability, algebra, number theory, game theory, and topology.
+- Co-organized a math club for a homeschool group with my sister, and helped run activities in combinatorics, probability, algebra, number theory, game theory and topology.
 
 ## Graduate Coursework
 
