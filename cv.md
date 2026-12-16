@@ -122,7 +122,7 @@ Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irr
 `2021-2023`
 **Graduate Teaching Assistant**, Montana State University 
 
-- Methods of Data Analysis II (STAT 412/512): helped design the curriculum, graded assignments and gave occasional lectures. Topics included experimental design, multi-factor ANOVA, repeated measures, logistic and Poisson regression, and introductions to multivariate and time series analysis.
+- Methods of Data Analysis II (STAT 412/512): helped design the curriculum and graded assignments. Topics included experimental design, multi-factor ANOVA, repeated measures, logistic and Poisson regression, and introductions to multivariate and time series analysis.
 - Introduction to Statistics (STAT 216): co-instructor for one semester and teaching assistant for a second. In both, lectured and wrote and graded exams and homework. Topics included estimators of location and spread, inference by randomization and classical methods, confidence intervals and hypothesis tests.
 
 `Summer 2022`
