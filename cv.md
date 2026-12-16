@@ -62,7 +62,7 @@ Shoreline Community College
 `2022-2026`
 **Statistical Collaborator (volunteer)**, Bimczok Lab, Montana State University
 
-- Began as projects in two Montana State courses with the lead author, which led to two papers (Jacobson et al. 2024, *Microorganisms*; Jacobson et al. 2025, *Veterinary Research*). Shared the statistical work with a second statistician, and helped design the *Mycoplasma* biofilm antimicrobial susceptibility study.
+- Began as course projects with the lead author in Experimental Design and Mixed Effects Models at Montana State, which led to two papers (Jacobson et al. 2024, *Microorganisms*; Jacobson et al. 2025, *Veterinary Research*). Shared the statistical work with a second statistician, and helped design the *Mycoplasma* biofilm antimicrobial susceptibility study.
 - Later, sole statistician for a lamb treatment study (Sonar et al. 2026, *Frontiers in Veterinary Science*).
 
 ## Publications {#publications}
