@@ -111,8 +111,10 @@ Jacobson BT, Sebrell TA, Zanca L, DeWit J, Sonar S, Hardy C, **Throolin M**, Bre
 `2023`
 Jacobson BT, DeWit J, Zanca L, Adams N, Jones K, **Throolin M**, Hardy C, Jones S, Kaker A, Sebrell A, Jutila M, Rynda-Apple A, Bimczok D. Health effects of Mycoplasma respiratory coinfection in a domestic sheep model. NIH Institute of Translational Health Sciences Summit, May 2023.
 
+## Presentations
+
 `2016`
-Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions](/documents/irregular-dice/). Poster, BYU–Hawaii Undergraduate Research Conference, May 2016.
+Barino K, **Throolin M** (co-first authors). [Probability Models for Rolling Irregular Dice in 2-Dimensions with Special Cases in 3-Dimensions](/documents/irregular-dice/). Poster presented jointly with K. Barino, BYU–Hawaii Undergraduate Research Conference, May 2016.
 
 ## Teaching Experience
 
