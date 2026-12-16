@@ -59,11 +59,11 @@ Shoreline Community College
 - 2024–present: statistical consultant to the Cardio Renal Metabolism Center (Beddhu team). Studies of diabetes care in veterans: comparative effectiveness of SGLT2 inhibitors and GLP-1 receptor agonists on kidney and cardiovascular outcomes, kidney failure risk, treatment discontinuation, and automatic e-consults for rural patients.
 - 2023–2024: statistical programmer and methodology advisor supporting statisticians in the Department of Population Health Sciences, including a secondary analysis of the RED-AF shared decision-making trial in atrial fibrillation.
 
-`2023-2026`
-**Statistical Collaborator**, Bimczok Lab, Montana State University
+`2022-2026`
+**Statistical Collaborator (volunteer)**, Bimczok Lab, Montana State University
 
-- Sole statistician on two of three resulting papers (Jacobson et al. 2024, *Microorganisms*; Sonar et al. 2026, *Frontiers in Veterinary Science*) and one of the statisticians on the third (Jacobson et al. 2025, *Veterinary Research*).
-- Worked with the lead author on the experimental design of the *Mycoplasma* biofilm antimicrobial susceptibility study; led the data analysis for the lamb infection studies.
+- Began as projects in two Montana State courses with the lead author, which led to two papers (Jacobson et al. 2024, *Microorganisms*; Jacobson et al. 2025, *Veterinary Research*). Shared the statistical work with a second statistician, and helped design the *Mycoplasma* biofilm antimicrobial susceptibility study.
+- Later, sole statistician for a lamb treatment study (Sonar et al. 2026, *Frontiers in Veterinary Science*).
 
 ## Publications {#publications}
 
