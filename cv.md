@@ -5,7 +5,7 @@ layout: resume
  
 ## Summary
 
-I am studying towards a PhD in Population Health Sciences, with an emphasis in biostatistics at the University of Utah. I am currently funded through a Research Assistantship and a TL1 Predoctoral Fellowship (Mountain States ASCEND, NIH CTSA). My research interests are causal inference, machine learning, and missing data; my current work develops weighting approaches for causal inference and extends them to heterogeneous treatment effects.
+I am studying towards a PhD in Population Health Sciences, with an emphasis in biostatistics at the University of Utah. I am currently funded through a Research Assistantship and a TL1 Predoctoral Fellowship (Mountain States ASCEND, NIH CTSA). My research interests include causal inference, transfer learning, machine learning, and missing data.
 
 ## Education
 
