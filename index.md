@@ -2,9 +2,10 @@
 layout: home
 title: About Michael
 excerpt: "About Me..."
+description: "Biostatistics PhD student at the University of Utah working on causal inference and transfer learning for clinical research."
 ---
 
-I am a PhD student in Population Health Sciences (emphasis in biostatistics) at the University of Utah, specializing in statistical methodology for clinical research such as causal inference, survival analysis, and high-dimensional data analysis. My current work focuses on developing and applying weighting approaches for causal inference and extending them to heterogeneous treatment effects. I am currently a predoctoral fellow on the Mountain States ASCEND TL1 training grant.
+I am a PhD student in Population Health Sciences (emphasis in biostatistics) at the University of Utah, specializing in statistical methodology for clinical research such as causal inference, survival analysis, and high-dimensional data analysis. My research interests include causal inference and transfer learning. I am currently a predoctoral fellow on the Mountain States ASCEND TL1 training grant.
 
 ## Academic Path
 

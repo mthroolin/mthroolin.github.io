@@ -5,6 +5,7 @@ baseurl: ""          # empty for user/organization sites
 # Site wide configuration
 
 title: Michael Throolin 
+description: "Biostatistics PhD student at the University of Utah working on causal inference and transfer learning for clinical research."
 locale: en_US
 logo: #logo.png # filename of a logo image that has been placed into your images directory
 
@@ -19,7 +20,7 @@ owner:
   linkedin: mthroolin
   resume: /documents/cv-pdf/  # CV as a PDF, made from the CV page when the site builds
   github: mthroolin
-  orcid: #orcid id
+  orcid: 0009-0001-4773-2781
   researchgate: # Michael-Throolin #researchgate username 
   mendeley: #mendeley username 
   google:
@@ -87,6 +88,10 @@ exclude: ["documents/BoosStefanskiQMD","lib", "config.rb", "Capfile", "config", 
 
 # Keep the PDF.js viewer's own files out of the sitemap
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/social-card.png   # link preview card (jekyll-seo-tag)
   - scope:
       path: "assets/pdfjs"
     values:
