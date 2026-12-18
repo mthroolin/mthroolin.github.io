@@ -24,7 +24,7 @@
   <article class="page">
     {% if page.url == '/cv/' %}<div class="cv-print-header">
       <p class="cv-name">{{ site.owner.name }}</p>
-      <p>{{ site.owner.email }} &middot; mthroolin.github.io &middot; linkedin.com/in/{{ site.owner.linkedin }} &middot; github.com/mthroolin{% if site.owner.orcid %} &middot; ORCID {{ site.owner.orcid }}{% endif %}</p>
+      <p>{{ site.owner.email }} &middot; mthroolin.github.io &middot; {% if site.owner.orcid %} &middot; ORCID {{ site.owner.orcid }}{% endif %}</p>
     </div>{% endif %}
     <div class="cv-title-row">
       <h1>{{ page.title }}</h1>
